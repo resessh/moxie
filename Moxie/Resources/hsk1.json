@@ -1,0 +1,6074 @@
+[
+  {
+    "id": "的",
+    "hanzi": "的",
+    "pinyin": "de",
+    "meaning": "〜の",
+    "level": 1,
+    "example": {
+      "before": "这是我",
+      "after": "书。",
+      "translation": "これは私の本です。"
+    }
+  },
+  {
+    "id": "我",
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "meaning": "私",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "是学生。",
+      "translation": "私は学生です。"
+    }
+  },
+  {
+    "id": "了",
+    "hanzi": "了",
+    "pinyin": "le",
+    "meaning": "(完了・変化を表す助詞)",
+    "level": 1,
+    "example": {
+      "before": "我买",
+      "after": "一本书。",
+      "translation": "私は本を1冊買いました。"
+    }
+  },
+  {
+    "id": "是",
+    "hanzi": "是",
+    "pinyin": "shì",
+    "meaning": "〜である",
+    "level": 1,
+    "example": {
+      "before": "我爸爸",
+      "after": "老师。",
+      "translation": "私の父は教師です。"
+    }
+  },
+  {
+    "id": "你",
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "meaning": "あなた",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "好吗？",
+      "translation": "お元気ですか。"
+    }
+  },
+  {
+    "id": "在",
+    "hanzi": "在",
+    "pinyin": "zài",
+    "meaning": "〜にいる・ある",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "学校。",
+      "translation": "彼は学校にいます。"
+    }
+  },
+  {
+    "id": "不",
+    "hanzi": "不",
+    "pinyin": "bù",
+    "meaning": "〜しない・〜でない",
+    "level": 1,
+    "example": {
+      "before": "我今天",
+      "after": "忙。",
+      "translation": "今日は忙しくありません。"
+    }
+  },
+  {
+    "id": "有",
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "meaning": "ある・持っている",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "很多朋友。",
+      "translation": "私には友達がたくさんいます。"
+    }
+  },
+  {
+    "id": "他",
+    "hanzi": "他",
+    "pinyin": "tā",
+    "meaning": "彼",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "是我哥哥。",
+      "translation": "彼は私の兄です。"
+    }
+  },
+  {
+    "id": "这",
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "meaning": "これ・この",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "是我妈妈。",
+      "translation": "こちらは私の母です。"
+    }
+  },
+  {
+    "id": "就",
+    "hanzi": "就",
+    "pinyin": "jiù",
+    "meaning": "もう・すぐに",
+    "level": 1,
+    "example": {
+      "before": "他七点",
+      "after": "来了。",
+      "translation": "彼は7時にはもう来ました。"
+    }
+  },
+  {
+    "id": "说",
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "meaning": "話す、言う",
+    "level": 1,
+    "example": {
+      "before": "请再",
+      "after": "一次。",
+      "translation": "もう一度言ってください。"
+    }
+  },
+  {
+    "id": "个",
+    "hanzi": "个",
+    "pinyin": "gè",
+    "meaning": "(人や物を数える量詞)個",
+    "level": 1,
+    "example": {
+      "before": "我们班有二十",
+      "after": "学生。",
+      "translation": "私たちのクラスには学生が20人います。"
+    }
+  },
+  {
+    "id": "和",
+    "hanzi": "和",
+    "pinyin": "hé",
+    "meaning": "〜と(並べる)",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "他是同学。",
+      "translation": "私と彼はクラスメートです。"
+    }
+  },
+  {
+    "id": "人",
+    "hanzi": "人",
+    "pinyin": "rén",
+    "meaning": "人",
+    "level": 1,
+    "example": {
+      "before": "那个",
+      "after": "是谁？",
+      "translation": "あの人は誰ですか。"
+    }
+  },
+  {
+    "id": "们",
+    "hanzi": "们",
+    "pinyin": "men",
+    "meaning": "(人の複数)〜たち",
+    "level": 1,
+    "example": {
+      "before": "孩子",
+      "after": "都很高兴。",
+      "translation": "子どもたちはみんな喜んでいます。"
+    }
+  },
+  {
+    "id": "我们",
+    "hanzi": "我们",
+    "pinyin": "wǒmen",
+    "meaning": "私たち",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "是好朋友。",
+      "translation": "私たちは親友です。"
+    }
+  },
+  {
+    "id": "要",
+    "hanzi": "要",
+    "pinyin": "yào",
+    "meaning": "ほしい・要る",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "这个。",
+      "translation": "これがほしいです。"
+    }
+  },
+  {
+    "id": "好",
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "meaning": "よい",
+    "level": 1,
+    "example": {
+      "before": "他是个",
+      "after": "人。",
+      "translation": "彼はいい人です。"
+    }
+  },
+  {
+    "id": "一",
+    "hanzi": "一",
+    "pinyin": "yī",
+    "meaning": "1・ひとつ",
+    "level": 1,
+    "example": {
+      "before": "我住在",
+      "after": "楼。",
+      "translation": "私は1階に住んでいます。"
+    }
+  },
+  {
+    "id": "会",
+    "hanzi": "会",
+    "pinyin": "huì",
+    "meaning": "(習って)できる",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "开车。",
+      "translation": "私は車の運転ができます。"
+    }
+  },
+  {
+    "id": "也",
+    "hanzi": "也",
+    "pinyin": "yě",
+    "meaning": "〜も",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "是学生。",
+      "translation": "私も学生です。"
+    }
+  },
+  {
+    "id": "都",
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "meaning": "みんな・全部",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "很忙。",
+      "translation": "私たちはみんな忙しいです。"
+    }
+  },
+  {
+    "id": "对",
+    "hanzi": "对",
+    "pinyin": "duì",
+    "meaning": "正しい・合っている",
+    "level": 1,
+    "example": {
+      "before": "我写的字",
+      "after": "吗？",
+      "translation": "私が書いた字は合っていますか。"
+    }
+  },
+  {
+    "id": "到",
+    "hanzi": "到",
+    "pinyin": "dào",
+    "meaning": "着く・〜まで",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "家了。",
+      "translation": "家に着きました。"
+    }
+  },
+  {
+    "id": "上",
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "meaning": "上・〜の上",
+    "level": 1,
+    "example": {
+      "before": "书在桌子",
+      "after": "。",
+      "translation": "本は机の上にあります。"
+    }
+  },
+  {
+    "id": "来",
+    "hanzi": "来",
+    "pinyin": "lái",
+    "meaning": "来る",
+    "level": 1,
+    "example": {
+      "before": "你明天",
+      "after": "吗？",
+      "translation": "明日来ますか。"
+    }
+  },
+  {
+    "id": "很",
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "meaning": "とても",
+    "level": 1,
+    "example": {
+      "before": "今天我",
+      "after": "累。",
+      "translation": "今日はとても疲れました。"
+    }
+  },
+  {
+    "id": "还",
+    "hanzi": "还",
+    "pinyin": "hái",
+    "meaning": "まだ・さらに",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "没来。",
+      "translation": "彼はまだ来ていません。"
+    }
+  },
+  {
+    "id": "去",
+    "hanzi": "去",
+    "pinyin": "qù",
+    "meaning": "行く",
+    "level": 1,
+    "example": {
+      "before": "明天我",
+      "after": "北京。",
+      "translation": "明日、北京に行きます。"
+    }
+  },
+  {
+    "id": "她",
+    "hanzi": "她",
+    "pinyin": "tā",
+    "meaning": "彼女",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "叫什么名字？",
+      "translation": "彼女の名前は何ですか。"
+    }
+  },
+  {
+    "id": "着",
+    "hanzi": "着",
+    "pinyin": "zhe",
+    "meaning": "(持続・状態を表す助詞)",
+    "level": 1,
+    "example": {
+      "before": "他坐",
+      "after": "看书。",
+      "translation": "彼は座って本を読んでいます。"
+    }
+  },
+  {
+    "id": "想",
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "meaning": "〜したい・思う",
+    "level": 1,
+    "example": {
+      "before": "我很",
+      "after": "去中国。",
+      "translation": "中国にとても行きたいです。"
+    }
+  },
+  {
+    "id": "给",
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "meaning": "与える・〜に",
+    "level": 1,
+    "example": {
+      "before": "请",
+      "after": "我一杯水。",
+      "translation": "水を1杯ください。"
+    }
+  },
+  {
+    "id": "没",
+    "hanzi": "没",
+    "pinyin": "méi",
+    "meaning": "〜しなかった",
+    "level": 1,
+    "example": {
+      "before": "昨天他",
+      "after": "来上课。",
+      "translation": "昨日、彼は授業に来ませんでした。"
+    }
+  },
+  {
+    "id": "没有",
+    "hanzi": "没有",
+    "pinyin": "méiyǒu",
+    "meaning": "ない・持っていない",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "哥哥。",
+      "translation": "私には兄がいません。"
+    }
+  },
+  {
+    "id": "能",
+    "hanzi": "能",
+    "pinyin": "néng",
+    "meaning": "できる・〜してよい",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "坐这儿吗？",
+      "translation": "ここに座ってもいいですか。"
+    }
+  },
+  {
+    "id": "那",
+    "hanzi": "那",
+    "pinyin": "nà",
+    "meaning": "あれ・あの",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "是什么？",
+      "translation": "あれは何ですか。"
+    }
+  },
+  {
+    "id": "他们",
+    "hanzi": "他们",
+    "pinyin": "tāmen",
+    "meaning": "彼ら",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "都是中国人。",
+      "translation": "彼らはみんな中国人です。"
+    }
+  },
+  {
+    "id": "看",
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "meaning": "見る・読む",
+    "level": 1,
+    "example": {
+      "before": "我喜欢",
+      "after": "电影。",
+      "translation": "私は映画を見るのが好きです。"
+    }
+  },
+  {
+    "id": "做",
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "meaning": "する・作る",
+    "level": 1,
+    "example": {
+      "before": "妈妈在",
+      "after": "饭。",
+      "translation": "母はご飯を作っています。"
+    }
+  },
+  {
+    "id": "什么",
+    "hanzi": "什么",
+    "pinyin": "shénme",
+    "meaning": "何",
+    "level": 1,
+    "example": {
+      "before": "你在看",
+      "after": "？",
+      "translation": "何を見ているのですか。"
+    }
+  },
+  {
+    "id": "吧",
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "meaning": "(提案・推量を表す助詞)",
+    "level": 1,
+    "example": {
+      "before": "我们去吃饭",
+      "after": "。",
+      "translation": "ご飯を食べに行きましょう。"
+    }
+  },
+  {
+    "id": "点",
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "meaning": "(時刻の)〜時",
+    "level": 1,
+    "example": {
+      "before": "我们八",
+      "after": "上课。",
+      "translation": "私たちは8時に授業が始まります。"
+    }
+  },
+  {
+    "id": "过",
+    "hanzi": "过",
+    "pinyin": "guo",
+    "meaning": "(経験を表す助詞)",
+    "level": 1,
+    "example": {
+      "before": "我去",
+      "after": "北京。",
+      "translation": "私は北京に行ったことがあります。"
+    }
+  },
+  {
+    "id": "大",
+    "hanzi": "大",
+    "pinyin": "dà",
+    "meaning": "大きい・年上だ",
+    "level": 1,
+    "example": {
+      "before": "这个包很",
+      "after": "。",
+      "translation": "このかばんは大きいです。"
+    }
+  },
+  {
+    "id": "从",
+    "hanzi": "从",
+    "pinyin": "cóng",
+    "meaning": "〜から",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "这儿到学校很远。",
+      "translation": "ここから学校までは遠いです。"
+    }
+  },
+  {
+    "id": "下",
+    "hanzi": "下",
+    "pinyin": "xià",
+    "meaning": "下・次の",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "个月回国。",
+      "translation": "私は来月帰国します。"
+    }
+  },
+  {
+    "id": "中",
+    "hanzi": "中",
+    "pinyin": "zhōng",
+    "meaning": "(範囲の)中で・真ん中",
+    "level": 1,
+    "example": {
+      "before": "我们三个人",
+      "after": "，他最高。",
+      "translation": "私たち3人の中で、彼がいちばん背が高いです。"
+    }
+  },
+  {
+    "id": "里",
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "meaning": "(〜の)中・内側",
+    "level": 1,
+    "example": {
+      "before": "钱在钱包",
+      "after": "。",
+      "translation": "お金は財布の中にあります。"
+    }
+  },
+  {
+    "id": "真",
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "meaning": "本当に",
+    "level": 1,
+    "example": {
+      "before": "今天",
+      "after": "冷！",
+      "translation": "今日は本当に寒いですね！"
+    }
+  },
+  {
+    "id": "现在",
+    "hanzi": "现在",
+    "pinyin": "xiànzài",
+    "meaning": "今、現在",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "几点了？",
+      "translation": "今、何時ですか。"
+    }
+  },
+  {
+    "id": "年",
+    "hanzi": "年",
+    "pinyin": "nián",
+    "meaning": "年・〜年間",
+    "level": 1,
+    "example": {
+      "before": "我学了两",
+      "after": "汉语。",
+      "translation": "私は中国語を2年間勉強しました。"
+    }
+  },
+  {
+    "id": "用",
+    "hanzi": "用",
+    "pinyin": "yòng",
+    "meaning": "使う・〜で",
+    "level": 1,
+    "example": {
+      "before": "你会",
+      "after": "电脑吗？",
+      "translation": "パソコンを使えますか。"
+    }
+  },
+  {
+    "id": "多",
+    "hanzi": "多",
+    "pinyin": "duō",
+    "meaning": "多い・たくさん",
+    "level": 1,
+    "example": {
+      "before": "这里人很",
+      "after": "。",
+      "translation": "ここは人が多いです。"
+    }
+  },
+  {
+    "id": "两",
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "meaning": "2つ・(数量の)2",
+    "level": 1,
+    "example": {
+      "before": "我有",
+      "after": "个姐姐。",
+      "translation": "私には姉が2人います。"
+    }
+  },
+  {
+    "id": "等",
+    "hanzi": "等",
+    "pinyin": "děng",
+    "meaning": "待つ",
+    "level": 1,
+    "example": {
+      "before": "我在门口",
+      "after": "你。",
+      "translation": "入り口であなたを待っています。"
+    }
+  },
+  {
+    "id": "吗",
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "meaning": "(疑問を表す助詞)",
+    "level": 1,
+    "example": {
+      "before": "你喜欢喝茶",
+      "after": "？",
+      "translation": "お茶は好きですか。"
+    }
+  },
+  {
+    "id": "天",
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "meaning": "日・〜日間",
+    "level": 1,
+    "example": {
+      "before": "一个星期有七",
+      "after": "。",
+      "translation": "1週間は7日です。"
+    }
+  },
+  {
+    "id": "出",
+    "hanzi": "出",
+    "pinyin": "chū",
+    "meaning": "出る",
+    "level": 1,
+    "example": {
+      "before": "爸爸",
+      "after": "门了。",
+      "translation": "父は出かけました。"
+    }
+  },
+  {
+    "id": "太",
+    "hanzi": "太",
+    "pinyin": "tài",
+    "meaning": "〜すぎる・とても",
+    "level": 1,
+    "example": {
+      "before": "这个",
+      "after": "贵了！",
+      "translation": "これは高すぎます！"
+    }
+  },
+  {
+    "id": "最",
+    "hanzi": "最",
+    "pinyin": "zuì",
+    "meaning": "最も・いちばん",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "喜欢吃面条儿。",
+      "translation": "私は麺がいちばん好きです。"
+    }
+  },
+  {
+    "id": "再",
+    "hanzi": "再",
+    "pinyin": "zài",
+    "meaning": "また・もう一度",
+    "level": 1,
+    "example": {
+      "before": "请",
+      "after": "写一次。",
+      "translation": "もう一度書いてください。"
+    }
+  },
+  {
+    "id": "呢",
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "meaning": "(〜は？と尋ねる助詞)",
+    "level": 1,
+    "example": {
+      "before": "我很好，你",
+      "after": "？",
+      "translation": "私は元気です。あなたは？"
+    }
+  },
+  {
+    "id": "次",
+    "hanzi": "次",
+    "pinyin": "cì",
+    "meaning": "〜回・〜度",
+    "level": 1,
+    "example": {
+      "before": "这个电影我看了两",
+      "after": "。",
+      "translation": "この映画は2回見ました。"
+    }
+  },
+  {
+    "id": "小",
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "meaning": "小さい・年下だ",
+    "level": 1,
+    "example": {
+      "before": "我的房间很",
+      "after": "。",
+      "translation": "私の部屋は小さいです。"
+    }
+  },
+  {
+    "id": "知道",
+    "hanzi": "知道",
+    "pinyin": "zhīdào",
+    "meaning": "知っている",
+    "level": 1,
+    "example": {
+      "before": "我不",
+      "after": "他的名字。",
+      "translation": "私は彼の名前を知りません。"
+    }
+  },
+  {
+    "id": "时候",
+    "hanzi": "时候",
+    "pinyin": "shíhou",
+    "meaning": "時・〜のとき",
+    "level": 1,
+    "example": {
+      "before": "我吃饭的",
+      "after": "看电视。",
+      "translation": "私はご飯を食べるとき、テレビを見ます。"
+    }
+  },
+  {
+    "id": "走",
+    "hanzi": "走",
+    "pinyin": "zǒu",
+    "meaning": "歩く・去る",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "着去吧。",
+      "translation": "歩いて行きましょう。"
+    }
+  },
+  {
+    "id": "工作",
+    "hanzi": "工作",
+    "pinyin": "gōngzuò",
+    "meaning": "仕事、働く",
+    "level": 1,
+    "example": {
+      "before": "你在哪儿",
+      "after": "？",
+      "translation": "どこで働いていますか。"
+    }
+  },
+  {
+    "id": "事",
+    "hanzi": "事",
+    "pinyin": "shì",
+    "meaning": "事・用事",
+    "level": 1,
+    "example": {
+      "before": "我今天有",
+      "after": "。",
+      "translation": "今日は用事があります。"
+    }
+  },
+  {
+    "id": "后",
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "meaning": "後ろ・〜の後",
+    "level": 1,
+    "example": {
+      "before": "下课",
+      "after": "我去图书馆。",
+      "translation": "授業の後、図書館に行きます。"
+    }
+  },
+  {
+    "id": "家",
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "meaning": "家・家庭",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "有四口人。",
+      "translation": "私の家は4人家族です。"
+    }
+  },
+  {
+    "id": "你们",
+    "hanzi": "你们",
+    "pinyin": "nǐmen",
+    "meaning": "あなたたち",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "是哪国人？",
+      "translation": "あなたたちはどこの国の人ですか。"
+    }
+  },
+  {
+    "id": "前",
+    "hanzi": "前",
+    "pinyin": "qián",
+    "meaning": "前・〜の前",
+    "level": 1,
+    "example": {
+      "before": "吃饭",
+      "after": "要洗手。",
+      "translation": "ご飯の前には手を洗いましょう。"
+    }
+  },
+  {
+    "id": "间",
+    "hanzi": "间",
+    "pinyin": "jiān",
+    "meaning": "(部屋を数える量詞)",
+    "level": 1,
+    "example": {
+      "before": "这",
+      "after": "教室很大。",
+      "translation": "この教室は広いです。"
+    }
+  },
+  {
+    "id": "时间",
+    "hanzi": "时间",
+    "pinyin": "shíjiān",
+    "meaning": "時間",
+    "level": 1,
+    "example": {
+      "before": "你明天有",
+      "after": "吗？",
+      "translation": "明日、時間がありますか。"
+    }
+  },
+  {
+    "id": "怎么",
+    "hanzi": "怎么",
+    "pinyin": "zěnme",
+    "meaning": "どう・どうして",
+    "level": 1,
+    "example": {
+      "before": "这个字",
+      "after": "写？",
+      "translation": "この字はどう書きますか。"
+    }
+  },
+  {
+    "id": "爱",
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "meaning": "愛する・好む",
+    "level": 1,
+    "example": {
+      "before": "妈妈很",
+      "after": "我。",
+      "translation": "母は私をとても愛しています。"
+    }
+  },
+  {
+    "id": "地",
+    "hanzi": "地",
+    "pinyin": "dì",
+    "meaning": "地面・床",
+    "level": 1,
+    "example": {
+      "before": "别坐在",
+      "after": "上！",
+      "translation": "床に座らないで！"
+    }
+  },
+  {
+    "id": "这些",
+    "hanzi": "这些",
+    "pinyin": "zhèxiē",
+    "meaning": "これら(の)",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "书都是我的。",
+      "translation": "これらの本は全部私のです。"
+    }
+  },
+  {
+    "id": "跟",
+    "hanzi": "跟",
+    "pinyin": "gēn",
+    "meaning": "〜と・ついて行く",
+    "level": 1,
+    "example": {
+      "before": "请",
+      "after": "我来。",
+      "translation": "私について来てください。"
+    }
+  },
+  {
+    "id": "喜欢",
+    "hanzi": "喜欢",
+    "pinyin": "xǐhuan",
+    "meaning": "好きだ、好む",
+    "level": 1,
+    "example": {
+      "before": "我很",
+      "after": "小猫。",
+      "translation": "私は子猫がとても好きです。"
+    }
+  },
+  {
+    "id": "吃",
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "meaning": "食べる",
+    "level": 1,
+    "example": {
+      "before": "你想",
+      "after": "什么？",
+      "translation": "何を食べたいですか。"
+    }
+  },
+  {
+    "id": "谁",
+    "hanzi": "谁",
+    "pinyin": "shéi",
+    "meaning": "誰",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "是你的老师？",
+      "translation": "誰があなたの先生ですか。"
+    }
+  },
+  {
+    "id": "新",
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "meaning": "新しい",
+    "level": 1,
+    "example": {
+      "before": "这本书是",
+      "after": "的。",
+      "translation": "この本は新しいです。"
+    }
+  },
+  {
+    "id": "找",
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "meaning": "探す・訪ねる",
+    "level": 1,
+    "example": {
+      "before": "我在",
+      "after": "我的手机。",
+      "translation": "私は携帯電話を探しています。"
+    }
+  },
+  {
+    "id": "打",
+    "hanzi": "打",
+    "pinyin": "dǎ",
+    "meaning": "打つ・(電話を)かける",
+    "level": 1,
+    "example": {
+      "before": "给我",
+      "after": "个电话吧。",
+      "translation": "私に電話してね。"
+    }
+  },
+  {
+    "id": "还有",
+    "hanzi": "还有",
+    "pinyin": "háiyǒu",
+    "meaning": "まだある・それから",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "一个妹妹。",
+      "translation": "私にはもう一人妹がいます。"
+    }
+  },
+  {
+    "id": "快",
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "meaning": "速い・早く",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "来吃饭！",
+      "translation": "早くご飯を食べに来て！"
+    }
+  },
+  {
+    "id": "今天",
+    "hanzi": "今天",
+    "pinyin": "jīntiān",
+    "meaning": "今日",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "是星期五。",
+      "translation": "今日は金曜日です。"
+    }
+  },
+  {
+    "id": "比",
+    "hanzi": "比",
+    "pinyin": "bǐ",
+    "meaning": "〜より",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "我高。",
+      "translation": "彼は私より背が高いです。"
+    }
+  },
+  {
+    "id": "话",
+    "hanzi": "话",
+    "pinyin": "huà",
+    "meaning": "話・言葉",
+    "level": 1,
+    "example": {
+      "before": "我说的",
+      "after": "你明白吗？",
+      "translation": "私の言ったこと、わかりますか。"
+    }
+  },
+  {
+    "id": "还是",
+    "hanzi": "还是",
+    "pinyin": "háishi",
+    "meaning": "それとも・やはり",
+    "level": 1,
+    "example": {
+      "before": "你喝茶",
+      "after": "喝水？",
+      "translation": "お茶を飲みますか、それとも水を飲みますか。"
+    }
+  },
+  {
+    "id": "觉得",
+    "hanzi": "觉得",
+    "pinyin": "juéde",
+    "meaning": "〜と思う・感じる",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "汉语不难。",
+      "translation": "中国語は難しくないと思います。"
+    }
+  },
+  {
+    "id": "月",
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "meaning": "月・〜月",
+    "level": 1,
+    "example": {
+      "before": "我的生日在五",
+      "after": "。",
+      "translation": "私の誕生日は5月です。"
+    }
+  },
+  {
+    "id": "看到",
+    "hanzi": "看到",
+    "pinyin": "kàndào",
+    "meaning": "見かける・目にする",
+    "level": 1,
+    "example": {
+      "before": "我在路上",
+      "after": "了王老师。",
+      "translation": "道で王先生を見かけました。"
+    }
+  },
+  {
+    "id": "起",
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "meaning": "起きる・立つ",
+    "level": 1,
+    "example": {
+      "before": "你明天几点",
+      "after": "？",
+      "translation": "明日は何時に起きますか。"
+    }
+  },
+  {
+    "id": "起来",
+    "hanzi": "起来",
+    "pinyin": "qǐlai",
+    "meaning": "起き上がる・立ち上がる",
+    "level": 1,
+    "example": {
+      "before": "请站",
+      "after": "。",
+      "translation": "立ち上がってください。"
+    }
+  },
+  {
+    "id": "一起",
+    "hanzi": "一起",
+    "pinyin": "yìqǐ",
+    "meaning": "一緒に",
+    "level": 1,
+    "example": {
+      "before": "我和妈妈",
+      "after": "去商店。",
+      "translation": "私は母と一緒に店に行きます。"
+    }
+  },
+  {
+    "id": "几",
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "meaning": "いくつ・何〜",
+    "level": 1,
+    "example": {
+      "before": "你女儿",
+      "after": "岁了？",
+      "translation": "娘さんはいくつですか。"
+    }
+  },
+  {
+    "id": "见",
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "meaning": "会う",
+    "level": 1,
+    "example": {
+      "before": "我们在哪儿",
+      "after": "？",
+      "translation": "どこで会いましょうか。"
+    }
+  },
+  {
+    "id": "车",
+    "hanzi": "车",
+    "pinyin": "chē",
+    "meaning": "車",
+    "level": 1,
+    "example": {
+      "before": "你的",
+      "after": "在哪儿？",
+      "translation": "あなたの車はどこですか。"
+    }
+  },
+  {
+    "id": "一些",
+    "hanzi": "一些",
+    "pinyin": "yìxiē",
+    "meaning": "いくつか・少し",
+    "level": 1,
+    "example": {
+      "before": "我买了",
+      "after": "水果。",
+      "translation": "果物を少し買いました。"
+    }
+  },
+  {
+    "id": "找到",
+    "hanzi": "找到",
+    "pinyin": "zhǎodào",
+    "meaning": "見つける",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "工作了！",
+      "translation": "仕事が見つかりました！"
+    }
+  },
+  {
+    "id": "听",
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "meaning": "聞く",
+    "level": 1,
+    "example": {
+      "before": "我喜欢",
+      "after": "音乐。",
+      "translation": "音楽を聞くのが好きです。"
+    }
+  },
+  {
+    "id": "手",
+    "hanzi": "手",
+    "pinyin": "shǒu",
+    "meaning": "手",
+    "level": 1,
+    "example": {
+      "before": "吃饭前要洗",
+      "after": "。",
+      "translation": "食事の前には手を洗いましょう。"
+    }
+  },
+  {
+    "id": "常",
+    "hanzi": "常",
+    "pinyin": "cháng",
+    "meaning": "よく・しばしば",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "去那个商店。",
+      "translation": "私はよくあの店に行きます。"
+    }
+  },
+  {
+    "id": "非常",
+    "hanzi": "非常",
+    "pinyin": "fēicháng",
+    "meaning": "非常に・とても",
+    "level": 1,
+    "example": {
+      "before": "这个菜",
+      "after": "好吃。",
+      "translation": "この料理はとてもおいしいです。"
+    }
+  },
+  {
+    "id": "开",
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "meaning": "開ける・運転する",
+    "level": 1,
+    "example": {
+      "before": "有人来了，我去",
+      "after": "门。",
+      "translation": "誰か来ました。私がドアを開けます。"
+    }
+  },
+  {
+    "id": "叫",
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "meaning": "〜という名前だ・呼ぶ",
+    "level": 1,
+    "example": {
+      "before": "你妹妹",
+      "after": "什么名字？",
+      "translation": "妹さんは何という名前ですか。"
+    }
+  },
+  {
+    "id": "子",
+    "hanzi": "子",
+    "pinyin": "zi",
+    "meaning": "(名詞をつくる接尾辞)",
+    "level": 1,
+    "example": {
+      "before": "他个",
+      "after": "很高。",
+      "translation": "彼は背が高いです。"
+    }
+  },
+  {
+    "id": "孩子",
+    "hanzi": "孩子",
+    "pinyin": "háizi",
+    "meaning": "子ども",
+    "level": 1,
+    "example": {
+      "before": "他们有两个",
+      "after": "。",
+      "translation": "彼らには子どもが2人います。"
+    }
+  },
+  {
+    "id": "这里",
+    "hanzi": "这里",
+    "pinyin": "zhèlǐ",
+    "meaning": "ここ(改まった言い方)",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "不能吃东西。",
+      "translation": "ここで物を食べてはいけません。"
+    }
+  },
+  {
+    "id": "别",
+    "hanzi": "别",
+    "pinyin": "bié",
+    "meaning": "〜しないで(禁止)",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "忘了你的手机。",
+      "translation": "携帯電話を忘れないでください。"
+    }
+  },
+  {
+    "id": "请",
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "meaning": "どうぞ(〜してください)",
+    "level": 1,
+    "example": {
+      "before": "老师，",
+      "after": "喝茶。",
+      "translation": "先生、お茶をどうぞ。"
+    }
+  },
+  {
+    "id": "钱",
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "meaning": "お金",
+    "level": 1,
+    "example": {
+      "before": "这个多少",
+      "after": "？",
+      "translation": "これはいくらですか。"
+    }
+  },
+  {
+    "id": "本",
+    "hanzi": "本",
+    "pinyin": "běn",
+    "meaning": "(本を数える量詞)〜冊",
+    "level": 1,
+    "example": {
+      "before": "我买了两",
+      "after": "书。",
+      "translation": "本を2冊買いました。"
+    }
+  },
+  {
+    "id": "回",
+    "hanzi": "回",
+    "pinyin": "huí",
+    "meaning": "帰る・戻る",
+    "level": 1,
+    "example": {
+      "before": "你什么时候",
+      "after": "北京？",
+      "translation": "いつ北京に帰りますか。"
+    }
+  },
+  {
+    "id": "东",
+    "hanzi": "东",
+    "pinyin": "dōng",
+    "meaning": "東",
+    "level": 1,
+    "example": {
+      "before": "我们从",
+      "after": "门进去吧。",
+      "translation": "東門から入りましょう。"
+    }
+  },
+  {
+    "id": "西",
+    "hanzi": "西",
+    "pinyin": "xī",
+    "meaning": "西",
+    "level": 1,
+    "example": {
+      "before": "我在学校",
+      "after": "门等你。",
+      "translation": "学校の西門で待っています。"
+    }
+  },
+  {
+    "id": "东西",
+    "hanzi": "东西",
+    "pinyin": "dōngxi",
+    "meaning": "物・品物",
+    "level": 1,
+    "example": {
+      "before": "你的",
+      "after": "在桌子上。",
+      "translation": "あなたの物は机の上にあります。"
+    }
+  },
+  {
+    "id": "三",
+    "hanzi": "三",
+    "pinyin": "sān",
+    "meaning": "3",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "个人一起去。",
+      "translation": "私たち3人で一緒に行きます。"
+    }
+  },
+  {
+    "id": "一样",
+    "hanzi": "一样",
+    "pinyin": "yíyàng",
+    "meaning": "同じだ",
+    "level": 1,
+    "example": {
+      "before": "我的手机和你的",
+      "after": "。",
+      "translation": "私の携帯電話はあなたのと同じです。"
+    }
+  },
+  {
+    "id": "买",
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "meaning": "買う",
+    "level": 1,
+    "example": {
+      "before": "我想",
+      "after": "一本书。",
+      "translation": "本を一冊買いたいです。"
+    }
+  },
+  {
+    "id": "重",
+    "hanzi": "重",
+    "pinyin": "zhòng",
+    "meaning": "重い",
+    "level": 1,
+    "example": {
+      "before": "这个包很",
+      "after": "。",
+      "translation": "このかばんは重いです。"
+    }
+  },
+  {
+    "id": "重要",
+    "hanzi": "重要",
+    "pinyin": "zhòngyào",
+    "meaning": "重要だ・大切だ",
+    "level": 1,
+    "example": {
+      "before": "身体最",
+      "after": "。",
+      "translation": "体がいちばん大切です。"
+    }
+  },
+  {
+    "id": "问",
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "meaning": "尋ねる・質問する",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "老师吧。",
+      "translation": "先生に聞いてみてください。"
+    }
+  },
+  {
+    "id": "告诉",
+    "hanzi": "告诉",
+    "pinyin": "gàosu",
+    "meaning": "知らせる・教える",
+    "level": 1,
+    "example": {
+      "before": "请",
+      "after": "我你的名字。",
+      "translation": "あなたの名前を教えてください。"
+    }
+  },
+  {
+    "id": "出来",
+    "hanzi": "出来",
+    "pinyin": "chūlai",
+    "meaning": "出てくる",
+    "level": 1,
+    "example": {
+      "before": "他从房间里",
+      "after": "了。",
+      "translation": "彼が部屋から出てきました。"
+    }
+  },
+  {
+    "id": "地方",
+    "hanzi": "地方",
+    "pinyin": "dìfang",
+    "meaning": "ところ・場所",
+    "level": 1,
+    "example": {
+      "before": "这个",
+      "after": "我来过。",
+      "translation": "この場所には来たことがあります。"
+    }
+  },
+  {
+    "id": "最后",
+    "hanzi": "最后",
+    "pinyin": "zuìhòu",
+    "meaning": "最後(に)",
+    "level": 1,
+    "example": {
+      "before": "他是",
+      "after": "一个来的。",
+      "translation": "彼は最後に来ました。"
+    }
+  },
+  {
+    "id": "老",
+    "hanzi": "老",
+    "pinyin": "lǎo",
+    "meaning": "年をとった・古い",
+    "level": 1,
+    "example": {
+      "before": "爷爷",
+      "after": "了，走路很慢。",
+      "translation": "祖父は年をとって、歩くのが遅くなりました。"
+    }
+  },
+  {
+    "id": "岁",
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "meaning": "(年齢の)〜歳",
+    "level": 1,
+    "example": {
+      "before": "我妹妹今年六",
+      "after": "。",
+      "translation": "妹は今年6歳です。"
+    }
+  },
+  {
+    "id": "行",
+    "hanzi": "行",
+    "pinyin": "xíng",
+    "meaning": "OKだ・かまわない",
+    "level": 1,
+    "example": {
+      "before": "明天不",
+      "after": "，我很忙。",
+      "translation": "明日はだめです。忙しいんです。"
+    }
+  },
+  {
+    "id": "号",
+    "hanzi": "号",
+    "pinyin": "hào",
+    "meaning": "〜日(日付・口語)",
+    "level": 1,
+    "example": {
+      "before": "今天几月几",
+      "after": "？",
+      "translation": "今日は何月何日ですか。"
+    }
+  },
+  {
+    "id": "朋友",
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "meaning": "友達",
+    "level": 1,
+    "example": {
+      "before": "她是我的好",
+      "after": "。",
+      "translation": "彼女は私の親友です。"
+    }
+  },
+  {
+    "id": "放",
+    "hanzi": "放",
+    "pinyin": "fàng",
+    "meaning": "置く・入れる",
+    "level": 1,
+    "example": {
+      "before": "你的手机",
+      "after": "在哪儿了？",
+      "translation": "携帯電話をどこに置きましたか。"
+    }
+  },
+  {
+    "id": "住",
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "meaning": "住む・泊まる",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "在北京。",
+      "translation": "私は北京に住んでいます。"
+    }
+  },
+  {
+    "id": "拿",
+    "hanzi": "拿",
+    "pinyin": "ná",
+    "meaning": "持つ・取る",
+    "level": 1,
+    "example": {
+      "before": "你手里",
+      "after": "的是什么？",
+      "translation": "手に持っているのは何ですか。"
+    }
+  },
+  {
+    "id": "高",
+    "hanzi": "高",
+    "pinyin": "gāo",
+    "meaning": "(背や高さが)高い",
+    "level": 1,
+    "example": {
+      "before": "他比我",
+      "after": "。",
+      "translation": "彼は私より背が高いです。"
+    }
+  },
+  {
+    "id": "正",
+    "hanzi": "正",
+    "pinyin": "zhèng",
+    "meaning": "ちょうど・まさに",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "要给你打电话。",
+      "translation": "ちょうどあなたに電話しようとしていました。"
+    }
+  },
+  {
+    "id": "先",
+    "hanzi": "先",
+    "pinyin": "xiān",
+    "meaning": "先に・まず",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "走吧。",
+      "translation": "先に行ってください。"
+    }
+  },
+  {
+    "id": "得到",
+    "hanzi": "得到",
+    "pinyin": "dédào",
+    "meaning": "得る・手に入れる",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "了老师的帮助。",
+      "translation": "彼は先生に助けてもらいました。"
+    }
+  },
+  {
+    "id": "那些",
+    "hanzi": "那些",
+    "pinyin": "nàxiē",
+    "meaning": "あれら・あの(複数)",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "人是谁？",
+      "translation": "あの人たちは誰ですか。"
+    }
+  },
+  {
+    "id": "准备",
+    "hanzi": "准备",
+    "pinyin": "zhǔnbèi",
+    "meaning": "準備する・〜するつもり",
+    "level": 1,
+    "example": {
+      "before": "我在",
+      "after": "考试。",
+      "translation": "私は試験の準備をしています。"
+    }
+  },
+  {
+    "id": "水",
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "meaning": "水",
+    "level": 1,
+    "example": {
+      "before": "给我一杯",
+      "after": "。",
+      "translation": "水を一杯ください。"
+    }
+  },
+  {
+    "id": "进",
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "meaning": "入る",
+    "level": 1,
+    "example": {
+      "before": "她",
+      "after": "了商店。",
+      "translation": "彼女は店に入りました。"
+    }
+  },
+  {
+    "id": "写",
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "meaning": "書く",
+    "level": 1,
+    "example": {
+      "before": "请",
+      "after": "你的名字。",
+      "translation": "お名前を書いてください。"
+    }
+  },
+  {
+    "id": "国",
+    "hanzi": "国",
+    "pinyin": "guó",
+    "meaning": "国",
+    "level": 1,
+    "example": {
+      "before": "你是哪",
+      "after": "人？",
+      "translation": "あなたはどこの国の人ですか。"
+    }
+  },
+  {
+    "id": "国家",
+    "hanzi": "国家",
+    "pinyin": "guójiā",
+    "meaning": "国・国家",
+    "level": 1,
+    "example": {
+      "before": "你去过哪些",
+      "after": "？",
+      "translation": "どの国に行ったことがありますか。"
+    }
+  },
+  {
+    "id": "您",
+    "hanzi": "您",
+    "pinyin": "nín",
+    "meaning": "あなた(敬称)",
+    "level": 1,
+    "example": {
+      "before": "老师，",
+      "after": "好！",
+      "translation": "先生、こんにちは！"
+    }
+  },
+  {
+    "id": "电",
+    "hanzi": "电",
+    "pinyin": "diàn",
+    "meaning": "電気",
+    "level": 1,
+    "example": {
+      "before": "我的手机没",
+      "after": "了。",
+      "translation": "携帯電話の電池が切れました。"
+    }
+  },
+  {
+    "id": "电话",
+    "hanzi": "电话",
+    "pinyin": "diànhuà",
+    "meaning": "電話",
+    "level": 1,
+    "example": {
+      "before": "有你的",
+      "after": "。",
+      "translation": "あなたに電話ですよ。"
+    }
+  },
+  {
+    "id": "女",
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "meaning": "女の・女性の",
+    "level": 1,
+    "example": {
+      "before": "我们老师是",
+      "after": "的。",
+      "translation": "私たちの先生は女性です。"
+    }
+  },
+  {
+    "id": "送",
+    "hanzi": "送",
+    "pinyin": "sòng",
+    "meaning": "送る・贈る",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "你去机场。",
+      "translation": "空港まで送ります。"
+    }
+  },
+  {
+    "id": "分",
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "meaning": "(時間の)〜分",
+    "level": 1,
+    "example": {
+      "before": "现在八点十",
+      "after": "。",
+      "translation": "今、8時10分です。"
+    }
+  },
+  {
+    "id": "笑",
+    "hanzi": "笑",
+    "pinyin": "xiào",
+    "meaning": "笑う",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "什么？",
+      "translation": "何を笑っているんですか。"
+    }
+  },
+  {
+    "id": "女人",
+    "hanzi": "女人",
+    "pinyin": "nǚrén",
+    "meaning": "(大人の)女の人",
+    "level": 1,
+    "example": {
+      "before": "那个",
+      "after": "是谁？",
+      "translation": "あの女の人は誰ですか。"
+    }
+  },
+  {
+    "id": "小时",
+    "hanzi": "小时",
+    "pinyin": "xiǎoshí",
+    "meaning": "〜時間",
+    "level": 1,
+    "example": {
+      "before": "坐火车要三个",
+      "after": "。",
+      "translation": "電車で3時間かかります。"
+    }
+  },
+  {
+    "id": "有些",
+    "hanzi": "有些",
+    "pinyin": "yǒuxiē",
+    "meaning": "少し・一部の",
+    "level": 1,
+    "example": {
+      "before": "今天",
+      "after": "冷。",
+      "translation": "今日は少し寒いです。"
+    }
+  },
+  {
+    "id": "帮",
+    "hanzi": "帮",
+    "pinyin": "bāng",
+    "meaning": "手伝う・助ける",
+    "level": 1,
+    "example": {
+      "before": "你能",
+      "after": "我一下吗？",
+      "translation": "ちょっと手伝ってもらえますか。"
+    }
+  },
+  {
+    "id": "日",
+    "hanzi": "日",
+    "pinyin": "rì",
+    "meaning": "〜日(日付・書き言葉)",
+    "level": 1,
+    "example": {
+      "before": "她三月五",
+      "after": "到北京。",
+      "translation": "彼女は3月5日に北京に着きます。"
+    }
+  },
+  {
+    "id": "别人",
+    "hanzi": "别人",
+    "pinyin": "biéren",
+    "meaning": "ほかの人・他人",
+    "level": 1,
+    "example": {
+      "before": "不要告诉",
+      "after": "。",
+      "translation": "ほかの人には言わないでください。"
+    }
+  },
+  {
+    "id": "站",
+    "hanzi": "站",
+    "pinyin": "zhàn",
+    "meaning": "立つ・駅",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "在门口。",
+      "translation": "彼は入口に立っています。"
+    }
+  },
+  {
+    "id": "路",
+    "hanzi": "路",
+    "pinyin": "lù",
+    "meaning": "道・道路",
+    "level": 1,
+    "example": {
+      "before": "我不认识",
+      "after": "。",
+      "translation": "私は道がわかりません。"
+    }
+  },
+  {
+    "id": "男",
+    "hanzi": "男",
+    "pinyin": "nán",
+    "meaning": "男の・男性の",
+    "level": 1,
+    "example": {
+      "before": "那个医生是",
+      "after": "的。",
+      "translation": "あの医者は男性です。"
+    }
+  },
+  {
+    "id": "男人",
+    "hanzi": "男人",
+    "pinyin": "nánrén",
+    "meaning": "(大人の)男の人",
+    "level": 1,
+    "example": {
+      "before": "门口站着一个",
+      "after": "。",
+      "translation": "入口に男の人が立っています。"
+    }
+  },
+  {
+    "id": "正在",
+    "hanzi": "正在",
+    "pinyin": "zhèngzài",
+    "meaning": "ちょうど〜している",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "吃饭。",
+      "translation": "今ちょうどご飯を食べているところです。"
+    }
+  },
+  {
+    "id": "门",
+    "hanzi": "门",
+    "pinyin": "mén",
+    "meaning": "ドア・門",
+    "level": 1,
+    "example": {
+      "before": "出去的时候请关",
+      "after": "。",
+      "translation": "出かけるときはドアを閉めてください。"
+    }
+  },
+  {
+    "id": "喝",
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "meaning": "飲む",
+    "level": 1,
+    "example": {
+      "before": "我想",
+      "after": "水。",
+      "translation": "水が飲みたいです。"
+    }
+  },
+  {
+    "id": "穿",
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "meaning": "着る・履く",
+    "level": 1,
+    "example": {
+      "before": "今天冷，你多",
+      "after": "点儿。",
+      "translation": "今日は寒いので、多めに着てください。"
+    }
+  },
+  {
+    "id": "学",
+    "hanzi": "学",
+    "pinyin": "xué",
+    "meaning": "学ぶ・習う",
+    "level": 1,
+    "example": {
+      "before": "我跟妈妈",
+      "after": "做菜。",
+      "translation": "母に料理を習っています。"
+    }
+  },
+  {
+    "id": "学校",
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "meaning": "学校",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "很大。",
+      "translation": "私たちの学校は大きいです。"
+    }
+  },
+  {
+    "id": "花",
+    "hanzi": "花",
+    "pinyin": "huā",
+    "meaning": "花・(お金を)使う",
+    "level": 1,
+    "example": {
+      "before": "这些",
+      "after": "真好看。",
+      "translation": "この花は本当にきれいですね。"
+    }
+  },
+  {
+    "id": "坐",
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "meaning": "座る・(乗り物に)乗る",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "这儿吧。",
+      "translation": "ここに座ってください。"
+    }
+  },
+  {
+    "id": "早",
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "meaning": "(時刻が)早い",
+    "level": 1,
+    "example": {
+      "before": "明天你",
+      "after": "点儿来。",
+      "translation": "明日は早めに来てください。"
+    }
+  },
+  {
+    "id": "身上",
+    "hanzi": "身上",
+    "pinyin": "shēnshang",
+    "meaning": "体に・身につけて",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "没有钱。",
+      "translation": "今、お金を持っていません。"
+    }
+  },
+  {
+    "id": "干",
+    "hanzi": "干",
+    "pinyin": "gàn",
+    "meaning": "やる・する(口語)",
+    "level": 1,
+    "example": {
+      "before": "我们一起",
+      "after": "吧！",
+      "translation": "一緒にやりましょう！"
+    }
+  },
+  {
+    "id": "认识",
+    "hanzi": "认识",
+    "pinyin": "rènshi",
+    "meaning": "知り合う・面識がある",
+    "level": 1,
+    "example": {
+      "before": "我们是在大学",
+      "after": "的。",
+      "translation": "私たちは大学で知り合いました。"
+    }
+  },
+  {
+    "id": "睡",
+    "hanzi": "睡",
+    "pinyin": "shuì",
+    "meaning": "眠る・寝る",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "了吗？",
+      "translation": "もう寝ましたか。"
+    }
+  },
+  {
+    "id": "明天",
+    "hanzi": "明天",
+    "pinyin": "míngtiān",
+    "meaning": "明日",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "见！",
+      "translation": "また明日！"
+    }
+  },
+  {
+    "id": "回来",
+    "hanzi": "回来",
+    "pinyin": "huílai",
+    "meaning": "帰ってくる",
+    "level": 1,
+    "example": {
+      "before": "妈妈，我",
+      "after": "了！",
+      "translation": "お母さん、ただいま！"
+    }
+  },
+  {
+    "id": "四",
+    "hanzi": "四",
+    "pinyin": "sì",
+    "meaning": "4",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "点见。",
+      "translation": "4時に会いましょう。"
+    }
+  },
+  {
+    "id": "块",
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "meaning": "(お金の単位)元の口語",
+    "level": 1,
+    "example": {
+      "before": "这个包五十",
+      "after": "。",
+      "translation": "このかばんは50元です。"
+    }
+  },
+  {
+    "id": "外",
+    "hanzi": "外",
+    "pinyin": "wài",
+    "meaning": "外・外側",
+    "level": 1,
+    "example": {
+      "before": "门",
+      "after": "有人。",
+      "translation": "ドアの外に誰かいます。"
+    }
+  },
+  {
+    "id": "晚",
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "meaning": "(時刻が)遅い",
+    "level": 1,
+    "example": {
+      "before": "现在太",
+      "after": "了。",
+      "translation": "今はもう遅すぎます。"
+    }
+  },
+  {
+    "id": "晚上",
+    "hanzi": "晚上",
+    "pinyin": "wǎnshang",
+    "meaning": "夜・晩",
+    "level": 1,
+    "example": {
+      "before": "今天",
+      "after": "你有时间吗？",
+      "translation": "今晩、時間はありますか。"
+    }
+  },
+  {
+    "id": "妈",
+    "hanzi": "妈",
+    "pinyin": "mā",
+    "meaning": "母さん・ママ",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "，我饿了。",
+      "translation": "お母さん、お腹すいた。"
+    }
+  },
+  {
+    "id": "球",
+    "hanzi": "球",
+    "pinyin": "qiú",
+    "meaning": "ボール",
+    "level": 1,
+    "example": {
+      "before": "这个",
+      "after": "是谁的？",
+      "translation": "このボールは誰のですか。"
+    }
+  },
+  {
+    "id": "谢谢",
+    "hanzi": "谢谢",
+    "pinyin": "xièxie",
+    "meaning": "ありがとう",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "你！",
+      "translation": "ありがとう！"
+    }
+  },
+  {
+    "id": "少",
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "meaning": "少ない",
+    "level": 1,
+    "example": {
+      "before": "今天人很",
+      "after": "。",
+      "translation": "今日は人が少ないです。"
+    }
+  },
+  {
+    "id": "多少",
+    "hanzi": "多少",
+    "pinyin": "duōshao",
+    "meaning": "どのくらい・いくつ",
+    "level": 1,
+    "example": {
+      "before": "你们班有",
+      "after": "学生？",
+      "translation": "あなたたちのクラスには学生が何人いますか。"
+    }
+  },
+  {
+    "id": "妈妈",
+    "hanzi": "妈妈",
+    "pinyin": "māma",
+    "meaning": "お母さん",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "很喜欢喝茶。",
+      "translation": "母はお茶を飲むのが大好きです。"
+    }
+  },
+  {
+    "id": "第",
+    "hanzi": "第",
+    "pinyin": "dì",
+    "meaning": "(順番を表す)第〜",
+    "level": 1,
+    "example": {
+      "before": "他是",
+      "after": "一个来的。",
+      "translation": "彼が一番最初に来ました。"
+    }
+  },
+  {
+    "id": "二",
+    "hanzi": "二",
+    "pinyin": "èr",
+    "meaning": "(数字・順番の)2",
+    "level": 1,
+    "example": {
+      "before": "我住在",
+      "after": "楼。",
+      "translation": "私は2階に住んでいます。"
+    }
+  },
+  {
+    "id": "第二",
+    "hanzi": "第二",
+    "pinyin": "dì'èr",
+    "meaning": "2番目・第2",
+    "level": 1,
+    "example": {
+      "before": "我是",
+      "after": "次来北京。",
+      "translation": "北京に来るのは2回目です。"
+    }
+  },
+  {
+    "id": "错",
+    "hanzi": "错",
+    "pinyin": "cuò",
+    "meaning": "間違っている・間違い",
+    "level": 1,
+    "example": {
+      "before": "这个字你写",
+      "after": "了。",
+      "translation": "この字、書き間違えていますよ。"
+    }
+  },
+  {
+    "id": "别的",
+    "hanzi": "别的",
+    "pinyin": "biéde",
+    "meaning": "ほかの(もの)",
+    "level": 1,
+    "example": {
+      "before": "你还要",
+      "after": "吗？",
+      "translation": "ほかに何か要りますか。"
+    }
+  },
+  {
+    "id": "难",
+    "hanzi": "难",
+    "pinyin": "nán",
+    "meaning": "難しい",
+    "level": 1,
+    "example": {
+      "before": "汉字很",
+      "after": "写。",
+      "translation": "漢字は書くのが難しいです。"
+    }
+  },
+  {
+    "id": "电影",
+    "hanzi": "电影",
+    "pinyin": "diànyǐng",
+    "meaning": "映画",
+    "level": 1,
+    "example": {
+      "before": "我们去看",
+      "after": "吧。",
+      "translation": "映画を見に行きましょう。"
+    }
+  },
+  {
+    "id": "哪",
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "meaning": "どれ・どの",
+    "level": 1,
+    "example": {
+      "before": "你是",
+      "after": "国人？",
+      "translation": "あなたはどこの国の人ですか。"
+    }
+  },
+  {
+    "id": "跑",
+    "hanzi": "跑",
+    "pinyin": "pǎo",
+    "meaning": "走る",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "得很快。",
+      "translation": "彼は走るのが速いです。"
+    }
+  },
+  {
+    "id": "回家",
+    "hanzi": "回家",
+    "pinyin": "huíjiā",
+    "meaning": "家に帰る",
+    "level": 1,
+    "example": {
+      "before": "我们一起",
+      "after": "吧。",
+      "translation": "一緒に家に帰りましょう。"
+    }
+  },
+  {
+    "id": "昨天",
+    "hanzi": "昨天",
+    "pinyin": "zuótiān",
+    "meaning": "昨日",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "我没去学校。",
+      "translation": "昨日は学校に行きませんでした。"
+    }
+  },
+  {
+    "id": "书",
+    "hanzi": "书",
+    "pinyin": "shū",
+    "meaning": "本・書物",
+    "level": 1,
+    "example": {
+      "before": "我喜欢看",
+      "after": "。",
+      "translation": "私は本を読むのが好きです。"
+    }
+  },
+  {
+    "id": "五",
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "meaning": "5",
+    "level": 1,
+    "example": {
+      "before": "我买了",
+      "after": "个包子。",
+      "translation": "肉まんを5個買いました。"
+    }
+  },
+  {
+    "id": "先生",
+    "hanzi": "先生",
+    "pinyin": "xiānsheng",
+    "meaning": "〜さん(男性)・夫",
+    "level": 1,
+    "example": {
+      "before": "王",
+      "after": "，您好！",
+      "translation": "王さん、こんにちは！"
+    }
+  },
+  {
+    "id": "动",
+    "hanzi": "动",
+    "pinyin": "dòng",
+    "meaning": "動く・動かす",
+    "level": 1,
+    "example": {
+      "before": "你别",
+      "after": "，我来。",
+      "translation": "動かないで、私がやります。"
+    }
+  },
+  {
+    "id": "医院",
+    "hanzi": "医院",
+    "pinyin": "yīyuàn",
+    "meaning": "病院",
+    "level": 1,
+    "example": {
+      "before": "他在",
+      "after": "工作。",
+      "translation": "彼は病院で働いています。"
+    }
+  },
+  {
+    "id": "真的",
+    "hanzi": "真的",
+    "pinyin": "zhēnde",
+    "meaning": "本当に・本当の",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "要走吗？",
+      "translation": "本当に行ってしまうんですか。"
+    }
+  },
+  {
+    "id": "远",
+    "hanzi": "远",
+    "pinyin": "yuǎn",
+    "meaning": "遠い",
+    "level": 1,
+    "example": {
+      "before": "学校不",
+      "after": "，走路去吧。",
+      "translation": "学校は遠くないので、歩いて行きましょう。"
+    }
+  },
+  {
+    "id": "口",
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "meaning": "口・(家族の人数の量詞)",
+    "level": 1,
+    "example": {
+      "before": "我家有四",
+      "after": "人。",
+      "translation": "私の家は4人家族です。"
+    }
+  },
+  {
+    "id": "学生",
+    "hanzi": "学生",
+    "pinyin": "xuésheng",
+    "meaning": "学生",
+    "level": 1,
+    "example": {
+      "before": "我们都是",
+      "after": "。",
+      "translation": "私たちはみんな学生です。"
+    }
+  },
+  {
+    "id": "儿子",
+    "hanzi": "儿子",
+    "pinyin": "érzi",
+    "meaning": "息子",
+    "level": 1,
+    "example": {
+      "before": "他的",
+      "after": "今年五岁。",
+      "translation": "彼の息子は今年5歳です。"
+    }
+  },
+  {
+    "id": "白",
+    "hanzi": "白",
+    "pinyin": "bái",
+    "meaning": "白い",
+    "level": 1,
+    "example": {
+      "before": "这个杯子是",
+      "after": "的。",
+      "translation": "このコップは白いです。"
+    }
+  },
+  {
+    "id": "明白",
+    "hanzi": "明白",
+    "pinyin": "míngbai",
+    "meaning": "分かる・理解する",
+    "level": 1,
+    "example": {
+      "before": "我不",
+      "after": "你说的话。",
+      "translation": "あなたの言っていることが分かりません。"
+    }
+  },
+  {
+    "id": "杯",
+    "hanzi": "杯",
+    "pinyin": "bēi",
+    "meaning": "(飲み物を数える量詞)杯",
+    "level": 1,
+    "example": {
+      "before": "我要一",
+      "after": "茶。",
+      "translation": "お茶を一杯ください。"
+    }
+  },
+  {
+    "id": "记",
+    "hanzi": "记",
+    "pinyin": "jì",
+    "meaning": "書き留める・覚える",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "一下我的电话。",
+      "translation": "私の電話番号を控えてください。"
+    }
+  },
+  {
+    "id": "记得",
+    "hanzi": "记得",
+    "pinyin": "jìde",
+    "meaning": "覚えている",
+    "level": 1,
+    "example": {
+      "before": "你还",
+      "after": "我吗？",
+      "translation": "私のことをまだ覚えていますか。"
+    }
+  },
+  {
+    "id": "歌",
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "meaning": "歌",
+    "level": 1,
+    "example": {
+      "before": "他唱的",
+      "after": "很好听。",
+      "translation": "彼が歌う歌はとてもすてきです。"
+    }
+  },
+  {
+    "id": "半",
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "meaning": "半",
+    "level": 1,
+    "example": {
+      "before": "现在三点",
+      "after": "。",
+      "translation": "今、3時半です。"
+    }
+  },
+  {
+    "id": "中国",
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "meaning": "中国",
+    "level": 1,
+    "example": {
+      "before": "我想去",
+      "after": "。",
+      "translation": "中国に行きたいです。"
+    }
+  },
+  {
+    "id": "身体",
+    "hanzi": "身体",
+    "pinyin": "shēntǐ",
+    "meaning": "体・健康",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "好吗？",
+      "translation": "お体の具合はいかがですか。"
+    }
+  },
+  {
+    "id": "元",
+    "hanzi": "元",
+    "pinyin": "yuán",
+    "meaning": "元(通貨単位・書き言葉)",
+    "level": 1,
+    "example": {
+      "before": "这本书三十",
+      "after": "。",
+      "translation": "この本は30元です。"
+    }
+  },
+  {
+    "id": "哪里",
+    "hanzi": "哪里",
+    "pinyin": "nǎlǐ",
+    "meaning": "どこ・とんでもない",
+    "level": 1,
+    "example": {
+      "before": "“你汉语真好！”“",
+      "after": "，还不行。”",
+      "translation": "「中国語が上手ですね！」「とんでもない、まだまだです。」"
+    }
+  },
+  {
+    "id": "包",
+    "hanzi": "包",
+    "pinyin": "bāo",
+    "meaning": "かばん・包む",
+    "level": 1,
+    "example": {
+      "before": "这个",
+      "after": "很好看。",
+      "translation": "このかばんはとてもすてきです。"
+    }
+  },
+  {
+    "id": "楼",
+    "hanzi": "楼",
+    "pinyin": "lóu",
+    "meaning": "ビル・(建物の)階",
+    "level": 1,
+    "example": {
+      "before": "我家在三",
+      "after": "。",
+      "translation": "うちは3階です。"
+    }
+  },
+  {
+    "id": "那里",
+    "hanzi": "那里",
+    "pinyin": "nàlǐ",
+    "meaning": "そこ・あそこ(改まった言い方)",
+    "level": 1,
+    "example": {
+      "before": "他在",
+      "after": "住了三年。",
+      "translation": "彼はそこに3年住んでいました。"
+    }
+  },
+  {
+    "id": "电视",
+    "hanzi": "电视",
+    "pinyin": "diànshì",
+    "meaning": "テレビ・テレビ番組",
+    "level": 1,
+    "example": {
+      "before": "我们一起看",
+      "after": "吧。",
+      "translation": "一緒にテレビを見ましょう。"
+    }
+  },
+  {
+    "id": "飞",
+    "hanzi": "飞",
+    "pinyin": "fēi",
+    "meaning": "飛ぶ",
+    "level": 1,
+    "example": {
+      "before": "我明天",
+      "after": "北京。",
+      "translation": "明日、北京へ飛びます。"
+    }
+  },
+  {
+    "id": "介绍",
+    "hanzi": "介绍",
+    "pinyin": "jièshào",
+    "meaning": "紹介する",
+    "level": 1,
+    "example": {
+      "before": "我给你",
+      "after": "一个朋友。",
+      "translation": "あなたに友達を一人紹介します。"
+    }
+  },
+  {
+    "id": "下午",
+    "hanzi": "下午",
+    "pinyin": "xiàwǔ",
+    "meaning": "午後",
+    "level": 1,
+    "example": {
+      "before": "明天",
+      "after": "我去医院。",
+      "translation": "明日の午後、病院に行きます。"
+    }
+  },
+  {
+    "id": "出去",
+    "hanzi": "出去",
+    "pinyin": "chūqu",
+    "meaning": "出かける・外へ出る",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "一下。",
+      "translation": "ちょっと出かけてきます。"
+    }
+  },
+  {
+    "id": "学习",
+    "hanzi": "学习",
+    "pinyin": "xuéxí",
+    "meaning": "勉強する、学ぶ",
+    "level": 1,
+    "example": {
+      "before": "我在大学",
+      "after": "汉语。",
+      "translation": "大学で中国語を勉強しています。"
+    }
+  },
+  {
+    "id": "老师",
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "meaning": "先生(教師)",
+    "level": 1,
+    "example": {
+      "before": "王",
+      "after": "教我们汉语。",
+      "translation": "王先生は私たちに中国語を教えています。"
+    }
+  },
+  {
+    "id": "六",
+    "hanzi": "六",
+    "pinyin": "liù",
+    "meaning": "6",
+    "level": 1,
+    "example": {
+      "before": "我家有",
+      "after": "口人。",
+      "translation": "うちは6人家族です。"
+    }
+  },
+  {
+    "id": "唱",
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "meaning": "歌う",
+    "level": 1,
+    "example": {
+      "before": "她",
+      "after": "得很好。",
+      "translation": "彼女は歌がとても上手です。"
+    }
+  },
+  {
+    "id": "大学",
+    "hanzi": "大学",
+    "pinyin": "dàxué",
+    "meaning": "大学",
+    "level": 1,
+    "example": {
+      "before": "他是",
+      "after": "老师。",
+      "translation": "彼は大学の先生です。"
+    }
+  },
+  {
+    "id": "病",
+    "hanzi": "病",
+    "pinyin": "bìng",
+    "meaning": "病気",
+    "level": 1,
+    "example": {
+      "before": "他的",
+      "after": "好了。",
+      "translation": "彼の病気は治りました。"
+    }
+  },
+  {
+    "id": "医生",
+    "hanzi": "医生",
+    "pinyin": "yīshēng",
+    "meaning": "医者",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "说我要多休息。",
+      "translation": "よく休むようにと医者に言われました。"
+    }
+  },
+  {
+    "id": "字",
+    "hanzi": "字",
+    "pinyin": "zì",
+    "meaning": "字・文字",
+    "level": 1,
+    "example": {
+      "before": "这个",
+      "after": "怎么读？",
+      "translation": "この字はどう読みますか。"
+    }
+  },
+  {
+    "id": "名字",
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "meaning": "名前",
+    "level": 1,
+    "example": {
+      "before": "你叫什么",
+      "after": "？",
+      "translation": "お名前は何ですか。"
+    }
+  },
+  {
+    "id": "她们",
+    "hanzi": "她们",
+    "pinyin": "tāmen",
+    "meaning": "彼女たち",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "都是我的同学。",
+      "translation": "彼女たちはみんな私の同級生です。"
+    }
+  },
+  {
+    "id": "马上",
+    "hanzi": "马上",
+    "pinyin": "mǎshàng",
+    "meaning": "すぐに",
+    "level": 1,
+    "example": {
+      "before": "等一下，我",
+      "after": "来。",
+      "translation": "ちょっと待って、すぐ行きます。"
+    }
+  },
+  {
+    "id": "今年",
+    "hanzi": "今年",
+    "pinyin": "jīnnián",
+    "meaning": "今年",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "二十岁。",
+      "translation": "私は今年20歳です。"
+    }
+  },
+  {
+    "id": "手机",
+    "hanzi": "手机",
+    "pinyin": "shǒujī",
+    "meaning": "携帯電話",
+    "level": 1,
+    "example": {
+      "before": "我的",
+      "after": "在哪儿？",
+      "translation": "私の携帯電話はどこですか。"
+    }
+  },
+  {
+    "id": "忙",
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "meaning": "忙しい",
+    "level": 1,
+    "example": {
+      "before": "我今天很",
+      "after": "。",
+      "translation": "今日はとても忙しいです。"
+    }
+  },
+  {
+    "id": "十",
+    "hanzi": "十",
+    "pinyin": "shí",
+    "meaning": "10",
+    "level": 1,
+    "example": {
+      "before": "我儿子",
+      "after": "岁了。",
+      "translation": "息子は10歳になりました。"
+    }
+  },
+  {
+    "id": "看见",
+    "hanzi": "看见",
+    "pinyin": "kànjiàn",
+    "meaning": "見かける・見える",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "我的书包了吗？",
+      "translation": "私のかばんを見かけませんでしたか。"
+    }
+  },
+  {
+    "id": "听到",
+    "hanzi": "听到",
+    "pinyin": "tīngdào",
+    "meaning": "耳にする・聞こえる",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "这个消息，我很高兴。",
+      "translation": "その知らせを聞いて、うれしいです。"
+    }
+  },
+  {
+    "id": "女儿",
+    "hanzi": "女儿",
+    "pinyin": "nǚ'ér",
+    "meaning": "娘",
+    "level": 1,
+    "example": {
+      "before": "他有一个",
+      "after": "。",
+      "translation": "彼には娘が一人います。"
+    }
+  },
+  {
+    "id": "说话",
+    "hanzi": "说话",
+    "pinyin": "shuōhuà",
+    "meaning": "話す・しゃべる",
+    "level": 1,
+    "example": {
+      "before": "上课的时候别",
+      "after": "。",
+      "translation": "授業中はしゃべらないで。"
+    }
+  },
+  {
+    "id": "汽车",
+    "hanzi": "汽车",
+    "pinyin": "qìchē",
+    "meaning": "自動車・車",
+    "level": 1,
+    "example": {
+      "before": "我爸爸会开",
+      "after": "。",
+      "translation": "父は車の運転ができます。"
+    }
+  },
+  {
+    "id": "爸",
+    "hanzi": "爸",
+    "pinyin": "bà",
+    "meaning": "父(くだけた言い方)",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "，我回来了！",
+      "translation": "父さん、ただいま！"
+    }
+  },
+  {
+    "id": "爸爸",
+    "hanzi": "爸爸",
+    "pinyin": "bàba",
+    "meaning": "お父さん",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "是医生。",
+      "translation": "私の父は医者です。"
+    }
+  },
+  {
+    "id": "高兴",
+    "hanzi": "高兴",
+    "pinyin": "gāoxìng",
+    "meaning": "うれしい",
+    "level": 1,
+    "example": {
+      "before": "认识你很",
+      "after": "。",
+      "translation": "お会いできてうれしいです。"
+    }
+  },
+  {
+    "id": "去年",
+    "hanzi": "去年",
+    "pinyin": "qùnián",
+    "meaning": "去年",
+    "level": 1,
+    "example": {
+      "before": "我是",
+      "after": "来北京的。",
+      "translation": "私は去年北京に来ました。"
+    }
+  },
+  {
+    "id": "热",
+    "hanzi": "热",
+    "pinyin": "rè",
+    "meaning": "暑い・熱い",
+    "level": 1,
+    "example": {
+      "before": "今天天气很",
+      "after": "。",
+      "translation": "今日はとても暑いです。"
+    }
+  },
+  {
+    "id": "试",
+    "hanzi": "试",
+    "pinyin": "shì",
+    "meaning": "試す",
+    "level": 1,
+    "example": {
+      "before": "我能",
+      "after": "一下吗？",
+      "translation": "試してみてもいいですか。"
+    }
+  },
+  {
+    "id": "来到",
+    "hanzi": "来到",
+    "pinyin": "láidào",
+    "meaning": "やって来る・到着する",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "了北京。",
+      "translation": "私たちは北京にやって来ました。"
+    }
+  },
+  {
+    "id": "睡觉",
+    "hanzi": "睡觉",
+    "pinyin": "shuìjiào",
+    "meaning": "寝る",
+    "level": 1,
+    "example": {
+      "before": "我十一点",
+      "after": "。",
+      "translation": "私は11時に寝ます。"
+    }
+  },
+  {
+    "id": "电脑",
+    "hanzi": "电脑",
+    "pinyin": "diànnǎo",
+    "meaning": "パソコン、コンピューター",
+    "level": 1,
+    "example": {
+      "before": "这是我的新",
+      "after": "。",
+      "translation": "これは私の新しいパソコンです。"
+    }
+  },
+  {
+    "id": "票",
+    "hanzi": "票",
+    "pinyin": "piào",
+    "meaning": "切符・チケット",
+    "level": 1,
+    "example": {
+      "before": "你买",
+      "after": "了吗？",
+      "translation": "チケットは買いましたか。"
+    }
+  },
+  {
+    "id": "床",
+    "hanzi": "床",
+    "pinyin": "chuáng",
+    "meaning": "ベッド",
+    "level": 1,
+    "example": {
+      "before": "他还在",
+      "after": "上睡觉。",
+      "translation": "彼はまだベッドで寝ています。"
+    }
+  },
+  {
+    "id": "回到",
+    "hanzi": "回到",
+    "pinyin": "huídào",
+    "meaning": "(〜に)戻る・帰り着く",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "家就睡觉了。",
+      "translation": "彼は家に帰るとすぐ寝ました。"
+    }
+  },
+  {
+    "id": "差",
+    "hanzi": "差",
+    "pinyin": "chà",
+    "meaning": "劣っている・足りない",
+    "level": 1,
+    "example": {
+      "before": "我的汉语还很",
+      "after": "。",
+      "translation": "私の中国語はまだ下手です。"
+    }
+  },
+  {
+    "id": "家里",
+    "hanzi": "家里",
+    "pinyin": "jiālǐ",
+    "meaning": "家(の中)・家庭",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "没有人。",
+      "translation": "家には誰もいません。"
+    }
+  },
+  {
+    "id": "教",
+    "hanzi": "教",
+    "pinyin": "jiāo",
+    "meaning": "教える",
+    "level": 1,
+    "example": {
+      "before": "你能",
+      "after": "我汉语吗？",
+      "translation": "中国語を教えてくれませんか。"
+    }
+  },
+  {
+    "id": "不用",
+    "hanzi": "不用",
+    "pinyin": "búyòng",
+    "meaning": "〜しなくてよい",
+    "level": 1,
+    "example": {
+      "before": "明天你",
+      "after": "来了。",
+      "translation": "明日は来なくていいですよ。"
+    }
+  },
+  {
+    "id": "读",
+    "hanzi": "读",
+    "pinyin": "dú",
+    "meaning": "読む・音読する",
+    "level": 1,
+    "example": {
+      "before": "请你",
+      "after": "一下课文。",
+      "translation": "本文を読んでみてください。"
+    }
+  },
+  {
+    "id": "忘",
+    "hanzi": "忘",
+    "pinyin": "wàng",
+    "meaning": "忘れる",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "了他的名字。",
+      "translation": "彼の名前を忘れました。"
+    }
+  },
+  {
+    "id": "认真",
+    "hanzi": "认真",
+    "pinyin": "rènzhēn",
+    "meaning": "まじめだ・真剣だ",
+    "level": 1,
+    "example": {
+      "before": "他学习很",
+      "after": "。",
+      "translation": "彼はとてもまじめに勉強します。"
+    }
+  },
+  {
+    "id": "房子",
+    "hanzi": "房子",
+    "pinyin": "fángzi",
+    "meaning": "(建物としての)家",
+    "level": 1,
+    "example": {
+      "before": "他家的",
+      "after": "很大。",
+      "translation": "彼の家はとても大きいです。"
+    }
+  },
+  {
+    "id": "冷",
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "meaning": "寒い・冷たい",
+    "level": 1,
+    "example": {
+      "before": "今天外边很",
+      "after": "。",
+      "translation": "今日は外がとても寒いです。"
+    }
+  },
+  {
+    "id": "山",
+    "hanzi": "山",
+    "pinyin": "shān",
+    "meaning": "山",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "上有很多树。",
+      "translation": "山には木がたくさんあります。"
+    }
+  },
+  {
+    "id": "飞机",
+    "hanzi": "飞机",
+    "pinyin": "fēijī",
+    "meaning": "飛行機",
+    "level": 1,
+    "example": {
+      "before": "我坐",
+      "after": "去上海。",
+      "translation": "飛行機で上海へ行きます。"
+    }
+  },
+  {
+    "id": "早上",
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "meaning": "朝",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "六点起床。",
+      "translation": "私は朝6時に起きます。"
+    }
+  },
+  {
+    "id": "回答",
+    "hanzi": "回答",
+    "pinyin": "huídá",
+    "meaning": "答える・答え",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "得很好。",
+      "translation": "とてもよく答えられましたね。"
+    }
+  },
+  {
+    "id": "关",
+    "hanzi": "关",
+    "pinyin": "guān",
+    "meaning": "閉める・(電源を)切る",
+    "level": 1,
+    "example": {
+      "before": "电视",
+      "after": "了吗？",
+      "translation": "テレビは消しましたか。"
+    }
+  },
+  {
+    "id": "哥",
+    "hanzi": "哥",
+    "pinyin": "gē",
+    "meaning": "兄(くだけた言い方)",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "在北京工作。",
+      "translation": "兄は北京で働いています。"
+    }
+  },
+  {
+    "id": "风",
+    "hanzi": "风",
+    "pinyin": "fēng",
+    "meaning": "風",
+    "level": 1,
+    "example": {
+      "before": "今天",
+      "after": "很大。",
+      "translation": "今日は風が強いです。"
+    }
+  },
+  {
+    "id": "回去",
+    "hanzi": "回去",
+    "pinyin": "huíqu",
+    "meaning": "帰っていく・戻っていく",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "问一下老师。",
+      "translation": "戻って先生に聞いてみます。"
+    }
+  },
+  {
+    "id": "累",
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "meaning": "疲れている",
+    "level": 1,
+    "example": {
+      "before": "工作了一天，我很",
+      "after": "。",
+      "translation": "一日働いて、とても疲れました。"
+    }
+  },
+  {
+    "id": "打开",
+    "hanzi": "打开",
+    "pinyin": "dǎkāi",
+    "meaning": "開ける・(電源を)入れる",
+    "level": 1,
+    "example": {
+      "before": "请",
+      "after": "课本。",
+      "translation": "教科書を開いてください。"
+    }
+  },
+  {
+    "id": "病人",
+    "hanzi": "病人",
+    "pinyin": "bìngrén",
+    "meaning": "病人・患者",
+    "level": 1,
+    "example": {
+      "before": "医院里",
+      "after": "很多。",
+      "translation": "病院には患者がたくさんいます。"
+    }
+  },
+  {
+    "id": "肉",
+    "hanzi": "肉",
+    "pinyin": "ròu",
+    "meaning": "肉",
+    "level": 1,
+    "example": {
+      "before": "我不吃",
+      "after": "。",
+      "translation": "私は肉を食べません。"
+    }
+  },
+  {
+    "id": "打电话",
+    "hanzi": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "meaning": "電話をかける",
+    "level": 1,
+    "example": {
+      "before": "我给妈妈",
+      "after": "。",
+      "translation": "母に電話をかけます。"
+    }
+  },
+  {
+    "id": "休息",
+    "hanzi": "休息",
+    "pinyin": "xiūxi",
+    "meaning": "休む・休憩する",
+    "level": 1,
+    "example": {
+      "before": "你累了，",
+      "after": "一下吧。",
+      "translation": "疲れたでしょう、少し休んでください。"
+    }
+  },
+  {
+    "id": "班",
+    "hanzi": "班",
+    "pinyin": "bān",
+    "meaning": "クラス・組",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "有三十个学生。",
+      "translation": "私たちのクラスには学生が30人います。"
+    }
+  },
+  {
+    "id": "坏",
+    "hanzi": "坏",
+    "pinyin": "huài",
+    "meaning": "悪い・壊れる",
+    "level": 1,
+    "example": {
+      "before": "我的电脑",
+      "after": "了。",
+      "translation": "パソコンが壊れました。"
+    }
+  },
+  {
+    "id": "一边",
+    "hanzi": "一边",
+    "pinyin": "yìbiān",
+    "meaning": "片側・〜しながら",
+    "level": 1,
+    "example": {
+      "before": "马路的",
+      "after": "都是商店。",
+      "translation": "道の片側はお店ばかりです。"
+    }
+  },
+  {
+    "id": "洗",
+    "hanzi": "洗",
+    "pinyin": "xǐ",
+    "meaning": "洗う",
+    "level": 1,
+    "example": {
+      "before": "吃饭前要",
+      "after": "手。",
+      "translation": "食事の前には手を洗いましょう。"
+    }
+  },
+  {
+    "id": "有的",
+    "hanzi": "有的",
+    "pinyin": "yǒude",
+    "meaning": "一部の(人・物)",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "学生没来。",
+      "translation": "来ていない学生もいます。"
+    }
+  },
+  {
+    "id": "毛",
+    "hanzi": "毛",
+    "pinyin": "máo",
+    "meaning": "(お金の単位)0.1元",
+    "level": 1,
+    "example": {
+      "before": "一个鸡蛋八",
+      "after": "钱。",
+      "translation": "卵は1個0.8元です。"
+    }
+  },
+  {
+    "id": "忘记",
+    "hanzi": "忘记",
+    "pinyin": "wàngjì",
+    "meaning": "忘れる",
+    "level": 1,
+    "example": {
+      "before": "我不会",
+      "after": "你的。",
+      "translation": "あなたのことは忘れません。"
+    }
+  },
+  {
+    "id": "房间",
+    "hanzi": "房间",
+    "pinyin": "fángjiān",
+    "meaning": "部屋",
+    "level": 1,
+    "example": {
+      "before": "我的",
+      "after": "很小。",
+      "translation": "私の部屋は狭いです。"
+    }
+  },
+  {
+    "id": "八",
+    "hanzi": "八",
+    "pinyin": "bā",
+    "meaning": "8",
+    "level": 1,
+    "example": {
+      "before": "我早上",
+      "after": "点去学校。",
+      "translation": "私は朝8時に学校へ行きます。"
+    }
+  },
+  {
+    "id": "左",
+    "hanzi": "左",
+    "pinyin": "zuǒ",
+    "meaning": "左",
+    "level": 1,
+    "example": {
+      "before": "他用",
+      "after": "手写字。",
+      "translation": "彼は左手で字を書きます。"
+    }
+  },
+  {
+    "id": "饭",
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "meaning": "ご飯・食事",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "做好了，快来吃吧！",
+      "translation": "ご飯ができたよ、早く食べにおいで！"
+    }
+  },
+  {
+    "id": "吃饭",
+    "hanzi": "吃饭",
+    "pinyin": "chīfàn",
+    "meaning": "食事をする",
+    "level": 1,
+    "example": {
+      "before": "我们一起去",
+      "after": "吧。",
+      "translation": "一緒にご飯を食べに行きましょう。"
+    }
+  },
+  {
+    "id": "动作",
+    "hanzi": "动作",
+    "pinyin": "dòngzuò",
+    "meaning": "動作・動き",
+    "level": 1,
+    "example": {
+      "before": "他的",
+      "after": "很快。",
+      "translation": "彼は動きが速いです。"
+    }
+  },
+  {
+    "id": "七",
+    "hanzi": "七",
+    "pinyin": "qī",
+    "meaning": "7",
+    "level": 1,
+    "example": {
+      "before": "一个星期有",
+      "after": "天。",
+      "translation": "1週間は7日です。"
+    }
+  },
+  {
+    "id": "菜",
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "meaning": "料理・野菜",
+    "level": 1,
+    "example": {
+      "before": "我想吃中国",
+      "after": "。",
+      "translation": "中華料理が食べたいです。"
+    }
+  },
+  {
+    "id": "衣服",
+    "hanzi": "衣服",
+    "pinyin": "yīfu",
+    "meaning": "服",
+    "level": 1,
+    "example": {
+      "before": "我去洗",
+      "after": "。",
+      "translation": "服を洗濯してきます。"
+    }
+  },
+  {
+    "id": "饿",
+    "hanzi": "饿",
+    "pinyin": "è",
+    "meaning": "お腹がすいた",
+    "level": 1,
+    "example": {
+      "before": "我很",
+      "after": "，想吃饭。",
+      "translation": "お腹がすいたので、ご飯が食べたいです。"
+    }
+  },
+  {
+    "id": "树",
+    "hanzi": "树",
+    "pinyin": "shù",
+    "meaning": "木",
+    "level": 1,
+    "example": {
+      "before": "我们在",
+      "after": "下休息吧。",
+      "translation": "木の下で休みましょう。"
+    }
+  },
+  {
+    "id": "右",
+    "hanzi": "右",
+    "pinyin": "yòu",
+    "meaning": "右",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "手拿的是什么？",
+      "translation": "右手に持っているのは何ですか。"
+    }
+  },
+  {
+    "id": "上班",
+    "hanzi": "上班",
+    "pinyin": "shàngbān",
+    "meaning": "出勤する・仕事に行く",
+    "level": 1,
+    "example": {
+      "before": "我开车",
+      "after": "。",
+      "translation": "私は車で出勤しています。"
+    }
+  },
+  {
+    "id": "生日",
+    "hanzi": "生日",
+    "pinyin": "shēngrì",
+    "meaning": "誕生日",
+    "level": 1,
+    "example": {
+      "before": "今天是我的",
+      "after": "。",
+      "translation": "今日は私の誕生日です。"
+    }
+  },
+  {
+    "id": "姐",
+    "hanzi": "姐",
+    "pinyin": "jiě",
+    "meaning": "姉・お姉ちゃん",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "，我饿了！",
+      "translation": "お姉ちゃん、お腹すいた！"
+    }
+  },
+  {
+    "id": "姐姐",
+    "hanzi": "姐姐",
+    "pinyin": "jiějie",
+    "meaning": "姉・お姉さん",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "比我大三岁。",
+      "translation": "姉は私より3歳年上です。"
+    }
+  },
+  {
+    "id": "课",
+    "hanzi": "课",
+    "pinyin": "kè",
+    "meaning": "授業・(教科書の)課",
+    "level": 1,
+    "example": {
+      "before": "今天下午没有",
+      "after": "。",
+      "translation": "今日の午後は授業がありません。"
+    }
+  },
+  {
+    "id": "一半",
+    "hanzi": "一半",
+    "pinyin": "yíbàn",
+    "meaning": "半分",
+    "level": 1,
+    "example": {
+      "before": "这个面包我吃了",
+      "after": "。",
+      "translation": "このパンは半分食べました。"
+    }
+  },
+  {
+    "id": "家人",
+    "hanzi": "家人",
+    "pinyin": "jiārén",
+    "meaning": "家族",
+    "level": 1,
+    "example": {
+      "before": "我的",
+      "after": "都很好。",
+      "translation": "私の家族はみんな元気です。"
+    }
+  },
+  {
+    "id": "有时",
+    "hanzi": "有时",
+    "pinyin": "yǒushí",
+    "meaning": "時には",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "也会生气。",
+      "translation": "彼も時には怒ることがあります。"
+    }
+  },
+  {
+    "id": "小姐",
+    "hanzi": "小姐",
+    "pinyin": "xiǎojiě",
+    "meaning": "お嬢さん・〜さん(女性)",
+    "level": 1,
+    "example": {
+      "before": "王",
+      "after": "，你好！",
+      "translation": "王さん、こんにちは！"
+    }
+  },
+  {
+    "id": "对不起",
+    "hanzi": "对不起",
+    "pinyin": "duìbuqǐ",
+    "meaning": "ごめんなさい、すみません",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "，我来晚了。",
+      "translation": "すみません、遅くなりました。"
+    }
+  },
+  {
+    "id": "进去",
+    "hanzi": "进去",
+    "pinyin": "jìnqu",
+    "meaning": "入っていく",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "看看吧。",
+      "translation": "中に入ってみましょう。"
+    }
+  },
+  {
+    "id": "哥哥",
+    "hanzi": "哥哥",
+    "pinyin": "gēge",
+    "meaning": "兄・お兄さん",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "在北京工作。",
+      "translation": "兄は北京で働いています。"
+    }
+  },
+  {
+    "id": "没什么",
+    "hanzi": "没什么",
+    "pinyin": "méishénme",
+    "meaning": "なんでもない",
+    "level": 1,
+    "example": {
+      "before": "“你怎么了？”“",
+      "after": "。”",
+      "translation": "「どうしたの？」「なんでもないよ。」"
+    }
+  },
+  {
+    "id": "路上",
+    "hanzi": "路上",
+    "pinyin": "lùshang",
+    "meaning": "道中・途中",
+    "level": 1,
+    "example": {
+      "before": "回家的",
+      "after": "下雨了。",
+      "translation": "帰り道で雨が降ってきました。"
+    }
+  },
+  {
+    "id": "天气",
+    "hanzi": "天气",
+    "pinyin": "tiānqì",
+    "meaning": "天気",
+    "level": 1,
+    "example": {
+      "before": "今天",
+      "after": "很好。",
+      "translation": "今日は天気がいいです。"
+    }
+  },
+  {
+    "id": "最好",
+    "hanzi": "最好",
+    "pinyin": "zuìhǎo",
+    "meaning": "〜したほうがいい",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "明天再来。",
+      "translation": "明日また来たほうがいいですよ。"
+    }
+  },
+  {
+    "id": "南",
+    "hanzi": "南",
+    "pinyin": "nán",
+    "meaning": "南",
+    "level": 1,
+    "example": {
+      "before": "我在学校",
+      "after": "门等你。",
+      "translation": "学校の南門で待っています。"
+    }
+  },
+  {
+    "id": "考",
+    "hanzi": "考",
+    "pinyin": "kǎo",
+    "meaning": "試験する・試験を受ける",
+    "level": 1,
+    "example": {
+      "before": "这次我",
+      "after": "得很好。",
+      "translation": "今回の試験はよくできました。"
+    }
+  },
+  {
+    "id": "考试",
+    "hanzi": "考试",
+    "pinyin": "kǎoshì",
+    "meaning": "試験・テスト",
+    "level": 1,
+    "example": {
+      "before": "明天有",
+      "after": "。",
+      "translation": "明日は試験があります。"
+    }
+  },
+  {
+    "id": "有时候",
+    "hanzi": "有时候",
+    "pinyin": "yǒushíhou",
+    "meaning": "時々",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "早上不吃饭。",
+      "translation": "私は時々、朝ご飯を食べないことがあります。"
+    }
+  },
+  {
+    "id": "慢",
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "meaning": "遅い・ゆっくり",
+    "level": 1,
+    "example": {
+      "before": "请说",
+      "after": "一点儿。",
+      "translation": "もう少しゆっくり話してください。"
+    }
+  },
+  {
+    "id": "旁边",
+    "hanzi": "旁边",
+    "pinyin": "pángbiān",
+    "meaning": "そば・隣",
+    "level": 1,
+    "example": {
+      "before": "学校",
+      "after": "有一个书店。",
+      "translation": "学校の隣に本屋があります。"
+    }
+  },
+  {
+    "id": "同学",
+    "hanzi": "同学",
+    "pinyin": "tóngxué",
+    "meaning": "同級生・クラスメート",
+    "level": 1,
+    "example": {
+      "before": "他是我的大学",
+      "after": "。",
+      "translation": "彼は大学の同級生です。"
+    }
+  },
+  {
+    "id": "北",
+    "hanzi": "北",
+    "pinyin": "běi",
+    "meaning": "北",
+    "level": 1,
+    "example": {
+      "before": "今天",
+      "after": "风很大。",
+      "translation": "今日は北風が強いです。"
+    }
+  },
+  {
+    "id": "帮忙",
+    "hanzi": "帮忙",
+    "pinyin": "bāngmáng",
+    "meaning": "手伝う",
+    "level": 1,
+    "example": {
+      "before": "明天你能来",
+      "after": "吗？",
+      "translation": "明日、手伝いに来てもらえますか？"
+    }
+  },
+  {
+    "id": "进来",
+    "hanzi": "进来",
+    "pinyin": "jìnlai",
+    "meaning": "入ってくる",
+    "level": 1,
+    "example": {
+      "before": "外边冷，快",
+      "after": "吧！",
+      "translation": "外は寒いから、早く入っておいで！"
+    }
+  },
+  {
+    "id": "见面",
+    "hanzi": "见面",
+    "pinyin": "jiànmiàn",
+    "meaning": "会う・顔を合わせる",
+    "level": 1,
+    "example": {
+      "before": "我明天跟朋友",
+      "after": "。",
+      "translation": "明日、友達と会います。"
+    }
+  },
+  {
+    "id": "好看",
+    "hanzi": "好看",
+    "pinyin": "hǎokàn",
+    "meaning": "きれいだ・見て面白い",
+    "level": 1,
+    "example": {
+      "before": "你的衣服真",
+      "after": "！",
+      "translation": "あなたの服、本当にきれいですね！"
+    }
+  },
+  {
+    "id": "中间",
+    "hanzi": "中间",
+    "pinyin": "zhōngjiān",
+    "meaning": "真ん中・間",
+    "level": 1,
+    "example": {
+      "before": "老师坐在",
+      "after": "。",
+      "translation": "先生は真ん中に座っています。"
+    }
+  },
+  {
+    "id": "女生",
+    "hanzi": "女生",
+    "pinyin": "nǚshēng",
+    "meaning": "女子学生・女の子",
+    "level": 1,
+    "example": {
+      "before": "我们班有十个",
+      "after": "。",
+      "translation": "私たちのクラスには女子が10人います。"
+    }
+  },
+  {
+    "id": "茶",
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "meaning": "お茶",
+    "level": 1,
+    "example": {
+      "before": "请喝",
+      "after": "。",
+      "translation": "お茶をどうぞ。"
+    }
+  },
+  {
+    "id": "地点",
+    "hanzi": "地点",
+    "pinyin": "dìdiǎn",
+    "meaning": "(決まった)場所・地点",
+    "level": 1,
+    "example": {
+      "before": "开会",
+      "after": "在三楼。",
+      "translation": "会議の場所は3階です。"
+    }
+  },
+  {
+    "id": "雨",
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "meaning": "雨",
+    "level": 1,
+    "example": {
+      "before": "外边",
+      "after": "很大。",
+      "translation": "外は雨が強く降っています。"
+    }
+  },
+  {
+    "id": "星期",
+    "hanzi": "星期",
+    "pinyin": "xīngqī",
+    "meaning": "曜日・週",
+    "level": 1,
+    "example": {
+      "before": "今天",
+      "after": "几？",
+      "translation": "今日は何曜日ですか？"
+    }
+  },
+  {
+    "id": "车上",
+    "hanzi": "车上",
+    "pinyin": "chēshàng",
+    "meaning": "車内・車の中",
+    "level": 1,
+    "example": {
+      "before": "我的书包忘在",
+      "after": "了。",
+      "translation": "かばんを車の中に忘れました。"
+    }
+  },
+  {
+    "id": "九",
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "meaning": "九・9",
+    "level": 1,
+    "example": {
+      "before": "我儿子",
+      "after": "岁了。",
+      "translation": "息子は9歳になりました。"
+    }
+  },
+  {
+    "id": "妹",
+    "hanzi": "妹",
+    "pinyin": "mèi",
+    "meaning": "妹(話し言葉)",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "也是大学生。",
+      "translation": "妹も大学生です。"
+    }
+  },
+  {
+    "id": "妹妹",
+    "hanzi": "妹妹",
+    "pinyin": "mèimei",
+    "meaning": "妹",
+    "level": 1,
+    "example": {
+      "before": "她是我",
+      "after": "。",
+      "translation": "彼女は私の妹です。"
+    }
+  },
+  {
+    "id": "生气",
+    "hanzi": "生气",
+    "pinyin": "shēngqì",
+    "meaning": "怒る",
+    "level": 1,
+    "example": {
+      "before": "你别",
+      "after": "了。",
+      "translation": "もう怒らないで。"
+    }
+  },
+  {
+    "id": "地上",
+    "hanzi": "地上",
+    "pinyin": "dìshang",
+    "meaning": "地面・床",
+    "level": 1,
+    "example": {
+      "before": "别坐在",
+      "after": "。",
+      "translation": "床に座らないで。"
+    }
+  },
+  {
+    "id": "上午",
+    "hanzi": "上午",
+    "pinyin": "shàngwǔ",
+    "meaning": "午前",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "有课。",
+      "translation": "午前中は授業があります。"
+    }
+  },
+  {
+    "id": "一会儿",
+    "hanzi": "一会儿",
+    "pinyin": "yíhuìr",
+    "meaning": "しばらく・少しの間",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "就回来。",
+      "translation": "少ししたら戻ります。"
+    }
+  },
+  {
+    "id": "贵",
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "meaning": "(値段が)高い",
+    "level": 1,
+    "example": {
+      "before": "这个太",
+      "after": "了。",
+      "translation": "これは高すぎます。"
+    }
+  },
+  {
+    "id": "记住",
+    "hanzi": "记住",
+    "pinyin": "jìzhù",
+    "meaning": "しっかり覚える",
+    "level": 1,
+    "example": {
+      "before": "这些字你",
+      "after": "了吗？",
+      "translation": "これらの字は覚えましたか？"
+    }
+  },
+  {
+    "id": "下次",
+    "hanzi": "下次",
+    "pinyin": "xiàcì",
+    "meaning": "次回・今度",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "我请你吃饭。",
+      "translation": "今度は私がごちそうします。"
+    }
+  },
+  {
+    "id": "知识",
+    "hanzi": "知识",
+    "pinyin": "zhīshi",
+    "meaning": "知識",
+    "level": 1,
+    "example": {
+      "before": "书里有很多有用的",
+      "after": "。",
+      "translation": "本には役に立つ知識がたくさんあります。"
+    }
+  },
+  {
+    "id": "机场",
+    "hanzi": "机场",
+    "pinyin": "jīchǎng",
+    "meaning": "空港",
+    "level": 1,
+    "example": {
+      "before": "我们打车去",
+      "after": "吧。",
+      "translation": "タクシーで空港へ行きましょう。"
+    }
+  },
+  {
+    "id": "学院",
+    "hanzi": "学院",
+    "pinyin": "xuéyuàn",
+    "meaning": "学部・単科大学",
+    "level": 1,
+    "example": {
+      "before": "我是外语",
+      "after": "的学生。",
+      "translation": "私は外国語学部の学生です。"
+    }
+  },
+  {
+    "id": "老人",
+    "hanzi": "老人",
+    "pinyin": "lǎorén",
+    "meaning": "お年寄り・老人",
+    "level": 1,
+    "example": {
+      "before": "家里有",
+      "after": "和孩子。",
+      "translation": "家にはお年寄りと子どもがいます。"
+    }
+  },
+  {
+    "id": "页",
+    "hanzi": "页",
+    "pinyin": "yè",
+    "meaning": "(量詞)ページ",
+    "level": 1,
+    "example": {
+      "before": "请看第十",
+      "after": "。",
+      "translation": "10ページを見てください。"
+    }
+  },
+  {
+    "id": "工人",
+    "hanzi": "工人",
+    "pinyin": "gōngrén",
+    "meaning": "労働者",
+    "level": 1,
+    "example": {
+      "before": "我爸爸是",
+      "after": "。",
+      "translation": "父は労働者です。"
+    }
+  },
+  {
+    "id": "那边",
+    "hanzi": "那边",
+    "pinyin": "nàbian",
+    "meaning": "あちら・向こう側",
+    "level": 1,
+    "example": {
+      "before": "饭店在马路",
+      "after": "。",
+      "translation": "レストランは道の向こう側にあります。"
+    }
+  },
+  {
+    "id": "弟",
+    "hanzi": "弟",
+    "pinyin": "dì",
+    "meaning": "弟",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "今年十岁。",
+      "translation": "弟は今年10歳です。"
+    }
+  },
+  {
+    "id": "弟弟",
+    "hanzi": "弟弟",
+    "pinyin": "dìdi",
+    "meaning": "弟",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "比我高。",
+      "translation": "弟は私より背が高いです。"
+    }
+  },
+  {
+    "id": "干净",
+    "hanzi": "干净",
+    "pinyin": "gānjìng",
+    "meaning": "清潔だ・きれいだ",
+    "level": 1,
+    "example": {
+      "before": "手洗",
+      "after": "了吗？",
+      "translation": "手はきれいに洗いましたか？"
+    }
+  },
+  {
+    "id": "在家",
+    "hanzi": "在家",
+    "pinyin": "zàijiā",
+    "meaning": "家にいる",
+    "level": 1,
+    "example": {
+      "before": "妈妈现在不",
+      "after": "。",
+      "translation": "母は今、家にいません。"
+    }
+  },
+  {
+    "id": "百",
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "meaning": "百・100",
+    "level": 1,
+    "example": {
+      "before": "这个包一",
+      "after": "块。",
+      "translation": "このかばんは100元です。"
+    }
+  },
+  {
+    "id": "网上",
+    "hanzi": "网上",
+    "pinyin": "wǎngshàng",
+    "meaning": "ネット上・オンライン",
+    "level": 1,
+    "example": {
+      "before": "我在",
+      "after": "买了一本书。",
+      "translation": "ネットで本を1冊買いました。"
+    }
+  },
+  {
+    "id": "好吃",
+    "hanzi": "好吃",
+    "pinyin": "hǎochī",
+    "meaning": "おいしい",
+    "level": 1,
+    "example": {
+      "before": "这个菜很",
+      "after": "。",
+      "translation": "この料理はとてもおいしいです。"
+    }
+  },
+  {
+    "id": "再见",
+    "hanzi": "再见",
+    "pinyin": "zàijiàn",
+    "meaning": "さようなら",
+    "level": 1,
+    "example": {
+      "before": "老师，",
+      "after": "！",
+      "translation": "先生、さようなら！"
+    }
+  },
+  {
+    "id": "明年",
+    "hanzi": "明年",
+    "pinyin": "míngnián",
+    "meaning": "来年",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "上大学。",
+      "translation": "私は来年大学に入ります。"
+    }
+  },
+  {
+    "id": "这儿",
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "meaning": "ここ(話し言葉)",
+    "level": 1,
+    "example": {
+      "before": "你坐",
+      "after": "吧。",
+      "translation": "ここに座って。"
+    }
+  },
+  {
+    "id": "哪儿",
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "meaning": "どこ(話し言葉)",
+    "level": 1,
+    "example": {
+      "before": "你家在",
+      "after": "？",
+      "translation": "あなたの家はどこですか？"
+    }
+  },
+  {
+    "id": "不对",
+    "hanzi": "不对",
+    "pinyin": "búduì",
+    "meaning": "正しくない・違う",
+    "level": 1,
+    "example": {
+      "before": "这个字",
+      "after": "。",
+      "translation": "この字は間違っています。"
+    }
+  },
+  {
+    "id": "中午",
+    "hanzi": "中午",
+    "pinyin": "zhōngwǔ",
+    "meaning": "昼・正午",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "不回家。",
+      "translation": "お昼は家に帰りません。"
+    }
+  },
+  {
+    "id": "起床",
+    "hanzi": "起床",
+    "pinyin": "qǐchuáng",
+    "meaning": "起きる・起床する",
+    "level": 1,
+    "example": {
+      "before": "我早上六点",
+      "after": "。",
+      "translation": "私は朝6時に起きます。"
+    }
+  },
+  {
+    "id": "是不是",
+    "hanzi": "是不是",
+    "pinyin": "shìbushì",
+    "meaning": "〜ではないか・〜かどうか",
+    "level": 1,
+    "example": {
+      "before": "你",
+      "after": "累了？",
+      "translation": "疲れたんじゃないですか？"
+    }
+  },
+  {
+    "id": "开车",
+    "hanzi": "开车",
+    "pinyin": "kāichē",
+    "meaning": "車を運転する",
+    "level": 1,
+    "example": {
+      "before": "你会",
+      "after": "吗？",
+      "translation": "車の運転ができますか？"
+    }
+  },
+  {
+    "id": "干什么",
+    "hanzi": "干什么",
+    "pinyin": "gànshénme",
+    "meaning": "何をする(か)",
+    "level": 1,
+    "example": {
+      "before": "你在",
+      "after": "？",
+      "translation": "何をしているの？"
+    }
+  },
+  {
+    "id": "奶",
+    "hanzi": "奶",
+    "pinyin": "nǎi",
+    "meaning": "乳・ミルク",
+    "level": 1,
+    "example": {
+      "before": "我想喝",
+      "after": "茶。",
+      "translation": "ミルクティーが飲みたいです。"
+    }
+  },
+  {
+    "id": "门口",
+    "hanzi": "门口",
+    "pinyin": "ménkǒu",
+    "meaning": "入り口・門の前",
+    "level": 1,
+    "example": {
+      "before": "学校",
+      "after": "有很多人。",
+      "translation": "学校の入り口に人がたくさんいます。"
+    }
+  },
+  {
+    "id": "常常",
+    "hanzi": "常常",
+    "pinyin": "chángcháng",
+    "meaning": "よく・しばしば",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "来我家玩儿。",
+      "translation": "彼はよく私の家に遊びに来ます。"
+    }
+  },
+  {
+    "id": "这边",
+    "hanzi": "这边",
+    "pinyin": "zhèbian",
+    "meaning": "こちら・こちら側",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "请。",
+      "translation": "こちらへどうぞ。"
+    }
+  },
+  {
+    "id": "男生",
+    "hanzi": "男生",
+    "pinyin": "nánshēng",
+    "meaning": "男子学生・男の子",
+    "level": 1,
+    "example": {
+      "before": "班里的",
+      "after": "都很高。",
+      "translation": "クラスの男子はみんな背が高いです。"
+    }
+  },
+  {
+    "id": "火车",
+    "hanzi": "火车",
+    "pinyin": "huǒchē",
+    "meaning": "列車・汽車",
+    "level": 1,
+    "example": {
+      "before": "我们坐",
+      "after": "去北京。",
+      "translation": "私たちは列車で北京へ行きます。"
+    }
+  },
+  {
+    "id": "奶奶",
+    "hanzi": "奶奶",
+    "pinyin": "nǎinai",
+    "meaning": "(父方の)祖母",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "今年八十岁了。",
+      "translation": "祖母は今年80歳になりました。"
+    }
+  },
+  {
+    "id": "上次",
+    "hanzi": "上次",
+    "pinyin": "shàngcì",
+    "meaning": "前回・この前",
+    "level": 1,
+    "example": {
+      "before": "这是我",
+      "after": "买的书。",
+      "translation": "これはこの前買った本です。"
+    }
+  },
+  {
+    "id": "唱歌",
+    "hanzi": "唱歌",
+    "pinyin": "chànggē",
+    "meaning": "歌を歌う",
+    "level": 1,
+    "example": {
+      "before": "我们去",
+      "after": "吧！",
+      "translation": "歌いに行こうよ！"
+    }
+  },
+  {
+    "id": "右边",
+    "hanzi": "右边",
+    "pinyin": "yòubian",
+    "meaning": "右側",
+    "level": 1,
+    "example": {
+      "before": "洗手间在",
+      "after": "。",
+      "translation": "トイレは右側です。"
+    }
+  },
+  {
+    "id": "上学",
+    "hanzi": "上学",
+    "pinyin": "shàngxué",
+    "meaning": "学校に行く・通学する",
+    "level": 1,
+    "example": {
+      "before": "明天我们不",
+      "after": "。",
+      "translation": "明日は学校に行きません。"
+    }
+  },
+  {
+    "id": "牛奶",
+    "hanzi": "牛奶",
+    "pinyin": "niúnǎi",
+    "meaning": "牛乳",
+    "level": 1,
+    "example": {
+      "before": "你要喝",
+      "after": "吗？",
+      "translation": "牛乳を飲みますか？"
+    }
+  },
+  {
+    "id": "女朋友",
+    "hanzi": "女朋友",
+    "pinyin": "nǚpéngyou",
+    "meaning": "彼女・ガールフレンド",
+    "level": 1,
+    "example": {
+      "before": "他有",
+      "after": "吗？",
+      "translation": "彼には彼女がいますか？"
+    }
+  },
+  {
+    "id": "上课",
+    "hanzi": "上课",
+    "pinyin": "shàngkè",
+    "meaning": "授業を受ける・授業をする",
+    "level": 1,
+    "example": {
+      "before": "我们八点",
+      "after": "。",
+      "translation": "私たちは8時に授業が始まります。"
+    }
+  },
+  {
+    "id": "爷爷",
+    "hanzi": "爷爷",
+    "pinyin": "yéye",
+    "meaning": "(父方の)祖父",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "在看电视。",
+      "translation": "おじいちゃんはテレビを見ています。"
+    }
+  },
+  {
+    "id": "听见",
+    "hanzi": "听见",
+    "pinyin": "tīngjiàn",
+    "meaning": "聞こえる",
+    "level": 1,
+    "example": {
+      "before": "你说什么？我没",
+      "after": "。",
+      "translation": "何て言ったの？聞こえなかったよ。"
+    }
+  },
+  {
+    "id": "新年",
+    "hanzi": "新年",
+    "pinyin": "xīnnián",
+    "meaning": "新年・お正月",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "好！",
+      "translation": "明けましておめでとう！"
+    }
+  },
+  {
+    "id": "男朋友",
+    "hanzi": "男朋友",
+    "pinyin": "nánpéngyou",
+    "meaning": "彼氏・ボーイフレンド",
+    "level": 1,
+    "example": {
+      "before": "这是我",
+      "after": "。",
+      "translation": "こちらは私の彼氏です。"
+    }
+  },
+  {
+    "id": "下班",
+    "hanzi": "下班",
+    "pinyin": "xiàbān",
+    "meaning": "仕事が終わる・退勤する",
+    "level": 1,
+    "example": {
+      "before": "你几点",
+      "after": "？",
+      "translation": "何時に仕事が終わりますか？"
+    }
+  },
+  {
+    "id": "水果",
+    "hanzi": "水果",
+    "pinyin": "shuǐguǒ",
+    "meaning": "果物",
+    "level": 1,
+    "example": {
+      "before": "我喜欢吃",
+      "after": "。",
+      "translation": "果物を食べるのが好きです。"
+    }
+  },
+  {
+    "id": "读书",
+    "hanzi": "读书",
+    "pinyin": "dúshū",
+    "meaning": "本を読む・勉強する",
+    "level": 1,
+    "example": {
+      "before": "他在北京",
+      "after": "。",
+      "translation": "彼は北京で勉強しています。"
+    }
+  },
+  {
+    "id": "那儿",
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "meaning": "そこ・あそこ(話し言葉)",
+    "level": 1,
+    "example": {
+      "before": "我家就在",
+      "after": "。",
+      "translation": "私の家はあそこです。"
+    }
+  },
+  {
+    "id": "商店",
+    "hanzi": "商店",
+    "pinyin": "shāngdiàn",
+    "meaning": "店、商店",
+    "level": 1,
+    "example": {
+      "before": "我去",
+      "after": "买东西。",
+      "translation": "店へ買い物に行きます。"
+    }
+  },
+  {
+    "id": "鸡蛋",
+    "hanzi": "鸡蛋",
+    "pinyin": "jīdàn",
+    "meaning": "卵・鶏卵",
+    "level": 1,
+    "example": {
+      "before": "我买了十个",
+      "after": "。",
+      "translation": "卵を10個買いました。"
+    }
+  },
+  {
+    "id": "没关系",
+    "hanzi": "没关系",
+    "pinyin": "méi guānxi",
+    "meaning": "大丈夫です、かまいません",
+    "level": 1,
+    "example": {
+      "before": "“对不起。”“",
+      "after": "。”",
+      "translation": "「ごめんなさい。」「大丈夫ですよ。」"
+    }
+  },
+  {
+    "id": "地图",
+    "hanzi": "地图",
+    "pinyin": "dìtú",
+    "meaning": "地図",
+    "level": 1,
+    "example": {
+      "before": "你有北京的",
+      "after": "吗？",
+      "translation": "北京の地図を持っていますか？"
+    }
+  },
+  {
+    "id": "坐下",
+    "hanzi": "坐下",
+    "pinyin": "zuòxià",
+    "meaning": "座る・腰を下ろす",
+    "level": 1,
+    "example": {
+      "before": "你们都",
+      "after": "吧。",
+      "translation": "みなさん、座ってください。"
+    }
+  },
+  {
+    "id": "零",
+    "hanzi": "零",
+    "pinyin": "líng",
+    "meaning": "ゼロ・零",
+    "level": 1,
+    "example": {
+      "before": "他考了",
+      "after": "分。",
+      "translation": "彼は0点を取りました。"
+    }
+  },
+  {
+    "id": "桌子",
+    "hanzi": "桌子",
+    "pinyin": "zhuōzi",
+    "meaning": "机・テーブル",
+    "level": 1,
+    "example": {
+      "before": "书在",
+      "after": "上。",
+      "translation": "本は机の上にあります。"
+    }
+  },
+  {
+    "id": "白天",
+    "hanzi": "白天",
+    "pinyin": "báitiān",
+    "meaning": "昼間・日中",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "很热，晚上很冷。",
+      "translation": "昼間は暑くて、夜は寒いです。"
+    }
+  },
+  {
+    "id": "请问",
+    "hanzi": "请问",
+    "pinyin": "qǐngwèn",
+    "meaning": "お尋ねします",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "，现在几点？",
+      "translation": "すみません、今何時ですか？"
+    }
+  },
+  {
+    "id": "哪些",
+    "hanzi": "哪些",
+    "pinyin": "nǎxiē",
+    "meaning": "どれ・どの(複数)",
+    "level": 1,
+    "example": {
+      "before": "你去过",
+      "after": "地方？",
+      "translation": "どんな所に行ったことがありますか？"
+    }
+  },
+  {
+    "id": "晚饭",
+    "hanzi": "晚饭",
+    "pinyin": "wǎnfàn",
+    "meaning": "夕食・晩ご飯",
+    "level": 1,
+    "example": {
+      "before": "我们一起吃",
+      "after": "吧。",
+      "translation": "一緒に晩ご飯を食べましょう。"
+    }
+  },
+  {
+    "id": "小学",
+    "hanzi": "小学",
+    "pinyin": "xiǎoxué",
+    "meaning": "小学校",
+    "level": 1,
+    "example": {
+      "before": "这是我的",
+      "after": "老师。",
+      "translation": "こちらは私の小学校の先生です。"
+    }
+  },
+  {
+    "id": "图书馆",
+    "hanzi": "图书馆",
+    "pinyin": "túshūguǎn",
+    "meaning": "図書館",
+    "level": 1,
+    "example": {
+      "before": "我去",
+      "after": "看书。",
+      "translation": "図書館に本を読みに行きます。"
+    }
+  },
+  {
+    "id": "开玩笑",
+    "hanzi": "开玩笑",
+    "pinyin": "kāiwánxiào",
+    "meaning": "冗談を言う",
+    "level": 1,
+    "example": {
+      "before": "别",
+      "after": "了！",
+      "translation": "冗談はやめてよ！"
+    }
+  },
+  {
+    "id": "国外",
+    "hanzi": "国外",
+    "pinyin": "guówài",
+    "meaning": "国外・海外",
+    "level": 1,
+    "example": {
+      "before": "他在",
+      "after": "工作。",
+      "translation": "彼は海外で働いています。"
+    }
+  },
+  {
+    "id": "日期",
+    "hanzi": "日期",
+    "pinyin": "rìqī",
+    "meaning": "日付",
+    "level": 1,
+    "example": {
+      "before": "请写上今天的",
+      "after": "。",
+      "translation": "今日の日付を書いてください。"
+    }
+  },
+  {
+    "id": "饭店",
+    "hanzi": "饭店",
+    "pinyin": "fàndiàn",
+    "meaning": "レストラン・ホテル",
+    "level": 1,
+    "example": {
+      "before": "这家",
+      "after": "的菜很好吃。",
+      "translation": "このレストランの料理はとてもおいしいです。"
+    }
+  },
+  {
+    "id": "中学",
+    "hanzi": "中学",
+    "pinyin": "zhōngxué",
+    "meaning": "中学・高校",
+    "level": 1,
+    "example": {
+      "before": "我哥哥是",
+      "after": "老师。",
+      "translation": "兄は中学校の先生です。"
+    }
+  },
+  {
+    "id": "上网",
+    "hanzi": "上网",
+    "pinyin": "shàngwǎng",
+    "meaning": "インターネットをする",
+    "level": 1,
+    "example": {
+      "before": "你喜欢",
+      "after": "吗？",
+      "translation": "インターネットをするのは好きですか。"
+    }
+  },
+  {
+    "id": "商场",
+    "hanzi": "商场",
+    "pinyin": "shāngchǎng",
+    "meaning": "ショッピングモール",
+    "level": 1,
+    "example": {
+      "before": "我们去",
+      "after": "买衣服吧。",
+      "translation": "ショッピングモールへ服を買いに行きましょう。"
+    }
+  },
+  {
+    "id": "楼下",
+    "hanzi": "楼下",
+    "pinyin": "lóuxià",
+    "meaning": "下の階",
+    "level": 1,
+    "example": {
+      "before": "他住在",
+      "after": "。",
+      "translation": "彼は下の階に住んでいます。"
+    }
+  },
+  {
+    "id": "面包",
+    "hanzi": "面包",
+    "pinyin": "miànbāo",
+    "meaning": "パン",
+    "level": 1,
+    "example": {
+      "before": "我早上吃",
+      "after": "。",
+      "translation": "私は朝パンを食べます。"
+    }
+  },
+  {
+    "id": "外国",
+    "hanzi": "外国",
+    "pinyin": "wàiguó",
+    "meaning": "外国",
+    "level": 1,
+    "example": {
+      "before": "他是",
+      "after": "人。",
+      "translation": "彼は外国人です。"
+    }
+  },
+  {
+    "id": "生病",
+    "hanzi": "生病",
+    "pinyin": "shēngbìng",
+    "meaning": "病気になる",
+    "level": 1,
+    "example": {
+      "before": "妈妈",
+      "after": "了。",
+      "translation": "母が病気になりました。"
+    }
+  },
+  {
+    "id": "好听",
+    "hanzi": "好听",
+    "pinyin": "hǎotīng",
+    "meaning": "(音や声が)きれいだ",
+    "level": 1,
+    "example": {
+      "before": "他唱歌很",
+      "after": "。",
+      "translation": "彼の歌声はとてもきれいです。"
+    }
+  },
+  {
+    "id": "开会",
+    "hanzi": "开会",
+    "pinyin": "kāihuì",
+    "meaning": "会議をする",
+    "level": 1,
+    "example": {
+      "before": "我下午要",
+      "after": "。",
+      "translation": "午後は会議があります。"
+    }
+  },
+  {
+    "id": "钱包",
+    "hanzi": "钱包",
+    "pinyin": "qiánbāo",
+    "meaning": "財布",
+    "level": 1,
+    "example": {
+      "before": "这是你的",
+      "after": "吗？",
+      "translation": "これはあなたの財布ですか。"
+    }
+  },
+  {
+    "id": "大学生",
+    "hanzi": "大学生",
+    "pinyin": "dàxuéshēng",
+    "meaning": "大学生",
+    "level": 1,
+    "example": {
+      "before": "我姐姐是",
+      "after": "。",
+      "translation": "姉は大学生です。"
+    }
+  },
+  {
+    "id": "车站",
+    "hanzi": "车站",
+    "pinyin": "chēzhàn",
+    "meaning": "駅・停留所",
+    "level": 1,
+    "example": {
+      "before": "我在",
+      "after": "等你。",
+      "translation": "駅で待っています。"
+    }
+  },
+  {
+    "id": "走路",
+    "hanzi": "走路",
+    "pinyin": "zǒulù",
+    "meaning": "歩く",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "去学校。",
+      "translation": "彼は歩いて学校へ行きます。"
+    }
+  },
+  {
+    "id": "小朋友",
+    "hanzi": "小朋友",
+    "pinyin": "xiǎopéngyǒu",
+    "meaning": "子ども(親しみを込めて)",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "，你几岁了？",
+      "translation": "きみ、何歳？"
+    }
+  },
+  {
+    "id": "左边",
+    "hanzi": "左边",
+    "pinyin": "zuǒbian",
+    "meaning": "左・左側",
+    "level": 1,
+    "example": {
+      "before": "医院在商店",
+      "after": "。",
+      "translation": "病院は店の左側にあります。"
+    }
+  },
+  {
+    "id": "北京",
+    "hanzi": "北京",
+    "pinyin": "Běijīng",
+    "meaning": "北京(ペキン)",
+    "level": 1,
+    "example": {
+      "before": "我想去",
+      "after": "看看。",
+      "translation": "北京に行ってみたいです。"
+    }
+  },
+  {
+    "id": "有用",
+    "hanzi": "有用",
+    "pinyin": "yǒuyòng",
+    "meaning": "役に立つ",
+    "level": 1,
+    "example": {
+      "before": "这本书很",
+      "after": "。",
+      "translation": "この本はとても役に立ちます。"
+    }
+  },
+  {
+    "id": "爱好",
+    "hanzi": "爱好",
+    "pinyin": "àihào",
+    "meaning": "趣味",
+    "level": 1,
+    "example": {
+      "before": "你有什么",
+      "after": "？",
+      "translation": "趣味は何ですか。"
+    }
+  },
+  {
+    "id": "不大",
+    "hanzi": "不大",
+    "pinyin": "búdà",
+    "meaning": "あまり〜ない",
+    "level": 1,
+    "example": {
+      "before": "他",
+      "after": "说话。",
+      "translation": "彼はあまりしゃべりません。"
+    }
+  },
+  {
+    "id": "午饭",
+    "hanzi": "午饭",
+    "pinyin": "wǔfàn",
+    "meaning": "昼ご飯",
+    "level": 1,
+    "example": {
+      "before": "我们一起吃",
+      "after": "吧。",
+      "translation": "一緒に昼ご飯を食べましょう。"
+    }
+  },
+  {
+    "id": "上车",
+    "hanzi": "上车",
+    "pinyin": "shàngchē",
+    "meaning": "(車などに)乗る",
+    "level": 1,
+    "example": {
+      "before": "快",
+      "after": "吧！",
+      "translation": "早く乗って！"
+    }
+  },
+  {
+    "id": "马路",
+    "hanzi": "马路",
+    "pinyin": "mǎlù",
+    "meaning": "大通り・道路",
+    "level": 1,
+    "example": {
+      "before": "不要在",
+      "after": "上玩儿。",
+      "translation": "道路で遊んではいけません。"
+    }
+  },
+  {
+    "id": "门票",
+    "hanzi": "门票",
+    "pinyin": "ménpiào",
+    "meaning": "入場券",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "多少钱？",
+      "translation": "入場券はいくらですか。"
+    }
+  },
+  {
+    "id": "机票",
+    "hanzi": "机票",
+    "pinyin": "jīpiào",
+    "meaning": "航空券",
+    "level": 1,
+    "example": {
+      "before": "我买了明天的",
+      "after": "。",
+      "translation": "明日の航空券を買いました。"
+    }
+  },
+  {
+    "id": "楼上",
+    "hanzi": "楼上",
+    "pinyin": "lóushàng",
+    "meaning": "上の階",
+    "level": 1,
+    "example": {
+      "before": "我的房间在",
+      "after": "。",
+      "translation": "私の部屋は上の階です。"
+    }
+  },
+  {
+    "id": "打球",
+    "hanzi": "打球",
+    "pinyin": "dǎqiú",
+    "meaning": "球技をする",
+    "level": 1,
+    "example": {
+      "before": "他很喜欢",
+      "after": "。",
+      "translation": "彼は球技が大好きです。"
+    }
+  },
+  {
+    "id": "下雨",
+    "hanzi": "下雨",
+    "pinyin": "xiàyǔ",
+    "meaning": "雨が降る",
+    "level": 1,
+    "example": {
+      "before": "明天会",
+      "after": "吗？",
+      "translation": "明日は雨が降りますか。"
+    }
+  },
+  {
+    "id": "下车",
+    "hanzi": "下车",
+    "pinyin": "xiàchē",
+    "meaning": "(車などから)降りる",
+    "level": 1,
+    "example": {
+      "before": "我在这儿",
+      "after": "。",
+      "translation": "ここで降ります。"
+    }
+  },
+  {
+    "id": "杯子",
+    "hanzi": "杯子",
+    "pinyin": "bēizi",
+    "meaning": "コップ・カップ",
+    "level": 1,
+    "example": {
+      "before": "我的",
+      "after": "在哪儿？",
+      "translation": "私のコップはどこですか。"
+    }
+  },
+  {
+    "id": "放假",
+    "hanzi": "放假",
+    "pinyin": "fàngjià",
+    "meaning": "休みになる",
+    "level": 1,
+    "example": {
+      "before": "我们下星期",
+      "after": "。",
+      "translation": "私たちは来週から休みです。"
+    }
+  },
+  {
+    "id": "路口",
+    "hanzi": "路口",
+    "pinyin": "lùkǒu",
+    "meaning": "交差点",
+    "level": 1,
+    "example": {
+      "before": "我们在前边的",
+      "after": "下车吧。",
+      "translation": "前の交差点で降りましょう。"
+    }
+  },
+  {
+    "id": "有名",
+    "hanzi": "有名",
+    "pinyin": "yǒumíng",
+    "meaning": "有名だ",
+    "level": 1,
+    "example": {
+      "before": "这家饭店很",
+      "after": "。",
+      "translation": "このレストランはとても有名です。"
+    }
+  },
+  {
+    "id": "中文",
+    "hanzi": "中文",
+    "pinyin": "Zhōngwén",
+    "meaning": "中国語(言葉と文字)",
+    "level": 1,
+    "example": {
+      "before": "你有",
+      "after": "名字吗？",
+      "translation": "中国語の名前はありますか。"
+    }
+  },
+  {
+    "id": "电视机",
+    "hanzi": "电视机",
+    "pinyin": "diànshìjī",
+    "meaning": "テレビ(本体)",
+    "level": 1,
+    "example": {
+      "before": "我家的",
+      "after": "坏了。",
+      "translation": "うちのテレビが壊れました。"
+    }
+  },
+  {
+    "id": "早饭",
+    "hanzi": "早饭",
+    "pinyin": "zǎofàn",
+    "meaning": "朝ご飯",
+    "level": 1,
+    "example": {
+      "before": "你吃",
+      "after": "了吗？",
+      "translation": "朝ご飯は食べましたか。"
+    }
+  },
+  {
+    "id": "一点儿",
+    "hanzi": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "meaning": "少し",
+    "level": 1,
+    "example": {
+      "before": "我会说",
+      "after": "汉语。",
+      "translation": "中国語が少し話せます。"
+    }
+  },
+  {
+    "id": "书店",
+    "hanzi": "书店",
+    "pinyin": "shūdiàn",
+    "meaning": "本屋・書店",
+    "level": 1,
+    "example": {
+      "before": "学校旁边有一个",
+      "after": "。",
+      "translation": "学校の隣に本屋があります。"
+    }
+  },
+  {
+    "id": "放学",
+    "hanzi": "放学",
+    "pinyin": "fàngxué",
+    "meaning": "学校が終わる・下校する",
+    "level": 1,
+    "example": {
+      "before": "我们四点",
+      "after": "。",
+      "translation": "私たちは4時に学校が終わります。"
+    }
+  },
+  {
+    "id": "关上",
+    "hanzi": "关上",
+    "pinyin": "guānshàng",
+    "meaning": "閉める",
+    "level": 1,
+    "example": {
+      "before": "请",
+      "after": "门。",
+      "translation": "ドアを閉めてください。"
+    }
+  },
+  {
+    "id": "玩儿",
+    "hanzi": "玩儿",
+    "pinyin": "wánr",
+    "meaning": "遊ぶ",
+    "level": 1,
+    "example": {
+      "before": "你来我家",
+      "after": "吧。",
+      "translation": "うちに遊びにおいでよ。"
+    }
+  },
+  {
+    "id": "半天",
+    "hanzi": "半天",
+    "pinyin": "bàntiān",
+    "meaning": "半日・長い間",
+    "level": 1,
+    "example": {
+      "before": "我等了你",
+      "after": "。",
+      "translation": "ずいぶん長いこと待ったよ。"
+    }
+  },
+  {
+    "id": "星期天",
+    "hanzi": "星期天",
+    "pinyin": "xīngqītiān",
+    "meaning": "日曜日(話し言葉)",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "你干什么？",
+      "translation": "日曜日は何をするの？"
+    }
+  },
+  {
+    "id": "车票",
+    "hanzi": "车票",
+    "pinyin": "chēpiào",
+    "meaning": "(バス・列車の)切符",
+    "level": 1,
+    "example": {
+      "before": "我去买",
+      "after": "。",
+      "translation": "切符を買いに行きます。"
+    }
+  },
+  {
+    "id": "看病",
+    "hanzi": "看病",
+    "pinyin": "kànbìng",
+    "meaning": "診察を受ける・診察する",
+    "level": 1,
+    "example": {
+      "before": "我下午去医院",
+      "after": "。",
+      "translation": "午後、病院へ診察を受けに行きます。"
+    }
+  },
+  {
+    "id": "电影院",
+    "hanzi": "电影院",
+    "pinyin": "diànyǐngyuàn",
+    "meaning": "映画館",
+    "level": 1,
+    "example": {
+      "before": "我们在",
+      "after": "门口见吧。",
+      "translation": "映画館の入り口で会いましょう。"
+    }
+  },
+  {
+    "id": "前天",
+    "hanzi": "前天",
+    "pinyin": "qiántiān",
+    "meaning": "おととい",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "买了一本书。",
+      "translation": "おととい本を1冊買いました。"
+    }
+  },
+  {
+    "id": "后天",
+    "hanzi": "后天",
+    "pinyin": "hòutiān",
+    "meaning": "あさって",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "见！",
+      "translation": "あさって会いましょう！"
+    }
+  },
+  {
+    "id": "渴",
+    "hanzi": "渴",
+    "pinyin": "kě",
+    "meaning": "のどが渇いている",
+    "level": 1,
+    "example": {
+      "before": "我",
+      "after": "了，想喝水。",
+      "translation": "のどが渇いたので、水が飲みたいです。"
+    }
+  },
+  {
+    "id": "洗手间",
+    "hanzi": "洗手间",
+    "pinyin": "xǐshǒujiān",
+    "meaning": "トイレ・お手洗い",
+    "level": 1,
+    "example": {
+      "before": "请问，",
+      "after": "在哪儿？",
+      "translation": "すみません、トイレはどこですか。"
+    }
+  },
+  {
+    "id": "下课",
+    "hanzi": "下课",
+    "pinyin": "xiàkè",
+    "meaning": "授業が終わる",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "了，我们去吃饭吧。",
+      "translation": "授業が終わったので、ご飯を食べに行きましょう。"
+    }
+  },
+  {
+    "id": "请假",
+    "hanzi": "请假",
+    "pinyin": "qǐngjià",
+    "meaning": "休みをもらう",
+    "level": 1,
+    "example": {
+      "before": "他今天",
+      "after": "了。",
+      "translation": "彼は今日休みをもらいました。"
+    }
+  },
+  {
+    "id": "米饭",
+    "hanzi": "米饭",
+    "pinyin": "mǐfàn",
+    "meaning": "(炊いた)ご飯",
+    "level": 1,
+    "example": {
+      "before": "我每天都吃",
+      "after": "。",
+      "translation": "私は毎日ご飯を食べます。"
+    }
+  },
+  {
+    "id": "里边",
+    "hanzi": "里边",
+    "pinyin": "lǐbian",
+    "meaning": "中・内側",
+    "level": 1,
+    "example": {
+      "before": "房间",
+      "after": "有人。",
+      "translation": "部屋の中に人がいます。"
+    }
+  },
+  {
+    "id": "外语",
+    "hanzi": "外语",
+    "pinyin": "wàiyǔ",
+    "meaning": "外国語",
+    "level": 1,
+    "example": {
+      "before": "你会说什么",
+      "after": "？",
+      "translation": "どんな外国語が話せますか。"
+    }
+  },
+  {
+    "id": "没事儿",
+    "hanzi": "没事儿",
+    "pinyin": "méishìr",
+    "meaning": "用事がない・大丈夫",
+    "level": 1,
+    "example": {
+      "before": "我今天晚上",
+      "after": "。",
+      "translation": "今晩は用事がありません。"
+    }
+  },
+  {
+    "id": "一块儿",
+    "hanzi": "一块儿",
+    "pinyin": "yíkuàir",
+    "meaning": "一緒に",
+    "level": 1,
+    "example": {
+      "before": "我们",
+      "after": "去吧。",
+      "translation": "一緒に行きましょう。"
+    }
+  },
+  {
+    "id": "书包",
+    "hanzi": "书包",
+    "pinyin": "shūbāo",
+    "meaning": "(通学用の)かばん",
+    "level": 1,
+    "example": {
+      "before": "我的",
+      "after": "很重。",
+      "translation": "私のかばんはとても重いです。"
+    }
+  },
+  {
+    "id": "小学生",
+    "hanzi": "小学生",
+    "pinyin": "xiǎoxuéshēng",
+    "meaning": "小学生",
+    "level": 1,
+    "example": {
+      "before": "她还是",
+      "after": "。",
+      "translation": "彼女はまだ小学生です。"
+    }
+  },
+  {
+    "id": "外边",
+    "hanzi": "外边",
+    "pinyin": "wàibian",
+    "meaning": "外・外側",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "很冷。",
+      "translation": "外はとても寒いです。"
+    }
+  },
+  {
+    "id": "中学生",
+    "hanzi": "中学生",
+    "pinyin": "zhōngxuéshēng",
+    "meaning": "中学生・高校生",
+    "level": 1,
+    "example": {
+      "before": "他们都是",
+      "after": "。",
+      "translation": "彼らはみんな中学生です。"
+    }
+  },
+  {
+    "id": "本子",
+    "hanzi": "本子",
+    "pinyin": "běnzi",
+    "meaning": "ノート",
+    "level": 1,
+    "example": {
+      "before": "我买了三个",
+      "after": "。",
+      "translation": "ノートを3冊買いました。"
+    }
+  },
+  {
+    "id": "星期日",
+    "hanzi": "星期日",
+    "pinyin": "xīngqīrì",
+    "meaning": "日曜日(書き言葉)",
+    "level": 1,
+    "example": {
+      "before": "图书馆",
+      "after": "不开门。",
+      "translation": "図書館は日曜日には開いていません。"
+    }
+  },
+  {
+    "id": "课本",
+    "hanzi": "课本",
+    "pinyin": "kèběn",
+    "meaning": "教科書",
+    "level": 1,
+    "example": {
+      "before": "请打开",
+      "after": "。",
+      "translation": "教科書を開いてください。"
+    }
+  },
+  {
+    "id": "汉语",
+    "hanzi": "汉语",
+    "pinyin": "Hànyǔ",
+    "meaning": "中国語",
+    "level": 1,
+    "example": {
+      "before": "你会说",
+      "after": "吗？",
+      "translation": "中国語を話せますか。"
+    }
+  },
+  {
+    "id": "后边",
+    "hanzi": "后边",
+    "pinyin": "hòubian",
+    "meaning": "後ろ・後方",
+    "level": 1,
+    "example": {
+      "before": "他在我",
+      "after": "。",
+      "translation": "彼は私の後ろにいます。"
+    }
+  },
+  {
+    "id": "西边",
+    "hanzi": "西边",
+    "pinyin": "xībian",
+    "meaning": "西・西側",
+    "level": 1,
+    "example": {
+      "before": "火车站在",
+      "after": "。",
+      "translation": "駅は西側にあります。"
+    }
+  },
+  {
+    "id": "上边",
+    "hanzi": "上边",
+    "pinyin": "shàngbian",
+    "meaning": "上・上の方",
+    "level": 1,
+    "example": {
+      "before": "桌子",
+      "after": "有一杯水。",
+      "translation": "机の上に水が1杯あります。"
+    }
+  },
+  {
+    "id": "打车",
+    "hanzi": "打车",
+    "pinyin": "dǎchē",
+    "meaning": "タクシーに乗る",
+    "level": 1,
+    "example": {
+      "before": "太晚了，我们",
+      "after": "回家吧。",
+      "translation": "遅くなったので、タクシーで帰りましょう。"
+    }
+  },
+  {
+    "id": "东边",
+    "hanzi": "东边",
+    "pinyin": "dōngbian",
+    "meaning": "東・東側",
+    "level": 1,
+    "example": {
+      "before": "我家在学校",
+      "after": "。",
+      "translation": "私の家は学校の東側にあります。"
+    }
+  },
+  {
+    "id": "包子",
+    "hanzi": "包子",
+    "pinyin": "bāozi",
+    "meaning": "中華まん",
+    "level": 1,
+    "example": {
+      "before": "早上我吃了两个",
+      "after": "。",
+      "translation": "朝、中華まんを2つ食べました。"
+    }
+  },
+  {
+    "id": "不客气",
+    "hanzi": "不客气",
+    "pinyin": "bú kèqi",
+    "meaning": "どういたしまして",
+    "level": 1,
+    "example": {
+      "before": "“谢谢你。”“",
+      "after": "。”",
+      "translation": "「ありがとう。」「どういたしまして。」"
+    }
+  },
+  {
+    "id": "南边",
+    "hanzi": "南边",
+    "pinyin": "nánbian",
+    "meaning": "南・南側",
+    "level": 1,
+    "example": {
+      "before": "书店在马路",
+      "after": "。",
+      "translation": "本屋は大通りの南側にあります。"
+    }
+  },
+  {
+    "id": "北边",
+    "hanzi": "北边",
+    "pinyin": "běibian",
+    "meaning": "北・北側",
+    "level": 1,
+    "example": {
+      "before": "医院在车站",
+      "after": "。",
+      "translation": "病院は駅の北側にあります。"
+    }
+  },
+  {
+    "id": "女孩儿",
+    "hanzi": "女孩儿",
+    "pinyin": "nǚháir",
+    "meaning": "女の子",
+    "level": 1,
+    "example": {
+      "before": "那个",
+      "after": "是我妹妹。",
+      "translation": "あの女の子は私の妹です。"
+    }
+  },
+  {
+    "id": "下边",
+    "hanzi": "下边",
+    "pinyin": "xiàbian",
+    "meaning": "下・下の方",
+    "level": 1,
+    "example": {
+      "before": "你的书在床",
+      "after": "。",
+      "translation": "あなたの本はベッドの下にあります。"
+    }
+  },
+  {
+    "id": "汉字",
+    "hanzi": "汉字",
+    "pinyin": "Hànzì",
+    "meaning": "漢字",
+    "level": 1,
+    "example": {
+      "before": "这个",
+      "after": "怎么读？",
+      "translation": "この漢字はどう読みますか。"
+    }
+  },
+  {
+    "id": "请进",
+    "hanzi": "请进",
+    "pinyin": "qǐngjìn",
+    "meaning": "どうぞお入りください",
+    "level": 1,
+    "example": {
+      "before": "老师，",
+      "after": "！",
+      "translation": "先生、どうぞお入りください！"
+    }
+  },
+  {
+    "id": "好玩儿",
+    "hanzi": "好玩儿",
+    "pinyin": "hǎowánr",
+    "meaning": "面白い・楽しい",
+    "level": 1,
+    "example": {
+      "before": "北京",
+      "after": "吗？",
+      "translation": "北京は楽しいですか。"
+    }
+  },
+  {
+    "id": "前边",
+    "hanzi": "前边",
+    "pinyin": "qiánbian",
+    "meaning": "前・前方",
+    "level": 1,
+    "example": {
+      "before": "车站就在",
+      "after": "。",
+      "translation": "駅はすぐこの先です。"
+    }
+  },
+  {
+    "id": "小孩儿",
+    "hanzi": "小孩儿",
+    "pinyin": "xiǎoháir",
+    "meaning": "(小さい)子ども",
+    "level": 1,
+    "example": {
+      "before": "我家有两个",
+      "after": "。",
+      "translation": "うちには子どもが2人います。"
+    }
+  },
+  {
+    "id": "教学楼",
+    "hanzi": "教学楼",
+    "pinyin": "jiàoxuélóu",
+    "meaning": "校舎",
+    "level": 1,
+    "example": {
+      "before": "图书馆在",
+      "after": "旁边。",
+      "translation": "図書館は校舎の隣にあります。"
+    }
+  },
+  {
+    "id": "网友",
+    "hanzi": "网友",
+    "pinyin": "wǎngyǒu",
+    "meaning": "ネット上の友達",
+    "level": 1,
+    "example": {
+      "before": "他是我的",
+      "after": "。",
+      "translation": "彼は私のネット友達です。"
+    }
+  },
+  {
+    "id": "课文",
+    "hanzi": "课文",
+    "pinyin": "kèwén",
+    "meaning": "(教科書の)本文",
+    "level": 1,
+    "example": {
+      "before": "我们一起读",
+      "after": "吧。",
+      "translation": "一緒に本文を読みましょう。"
+    }
+  },
+  {
+    "id": "请坐",
+    "hanzi": "请坐",
+    "pinyin": "qǐngzuò",
+    "meaning": "どうぞお座りください",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "，请喝茶。",
+      "translation": "どうぞお座りください。お茶をどうぞ。"
+    }
+  },
+  {
+    "id": "半年",
+    "hanzi": "半年",
+    "pinyin": "bànnián",
+    "meaning": "半年",
+    "level": 1,
+    "example": {
+      "before": "我学了",
+      "after": "汉语。",
+      "translation": "中国語を半年勉強しました。"
+    }
+  },
+  {
+    "id": "听写",
+    "hanzi": "听写",
+    "pinyin": "tīngxiě",
+    "meaning": "書き取り(をする)",
+    "level": 1,
+    "example": {
+      "before": "今天我们",
+      "after": "汉字。",
+      "translation": "今日は漢字の書き取りをします。"
+    }
+  },
+  {
+    "id": "面条儿",
+    "hanzi": "面条儿",
+    "pinyin": "miàntiáor",
+    "meaning": "麺類",
+    "level": 1,
+    "example": {
+      "before": "我想吃",
+      "after": "。",
+      "translation": "麺が食べたいです。"
+    }
+  },
+  {
+    "id": "男孩儿",
+    "hanzi": "男孩儿",
+    "pinyin": "nánháir",
+    "meaning": "男の子",
+    "level": 1,
+    "example": {
+      "before": "那个",
+      "after": "是谁？",
+      "translation": "あの男の子は誰ですか。"
+    }
+  },
+  {
+    "id": "一下儿",
+    "hanzi": "一下儿",
+    "pinyin": "yíxiàr",
+    "meaning": "ちょっと(〜する)",
+    "level": 1,
+    "example": {
+      "before": "我来介绍",
+      "after": "。",
+      "translation": "ちょっと紹介させてください。"
+    }
+  },
+  {
+    "id": "有一些",
+    "hanzi": "有一些",
+    "pinyin": "yǒuyìxiē",
+    "meaning": "一部の・いくらかの",
+    "level": 1,
+    "example": {
+      "before": "",
+      "after": "人不喜欢吃肉。",
+      "translation": "肉が好きではない人もいます。"
+    }
+  }
+]
